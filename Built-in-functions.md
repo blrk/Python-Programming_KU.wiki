@@ -1,0 +1,1 @@
+* Python includes many useful functions, which are organized in libraries of code called modules.
