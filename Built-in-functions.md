@@ -12,4 +12,7 @@ functions
 The math Module
 
 ***
-
+* import all the math functions
+`from math import *`
+* load a specific module 
+`from math import sqrt`
