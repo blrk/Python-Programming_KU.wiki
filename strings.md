@@ -21,4 +21,25 @@ Traceback (most recent call last):
 IndexError: string index out of range
 >>> 
 </pre>
+# Slicing for Substrings
+* Python’s subscript operator to obtain a substring through a process called slicing. 
+* To extract a substring, the programmer places a colon ( : ) in the subscript. 
+* An integer value can appear on either side of the colon
+<pre>
+>>> str1="Karunya University"
+>>> str1[:4]
+'Karu'
+>>> str1[4:]
+'nya University'
+>>> str1[8:]
+'University'
+>>> str1[8:20]
+'University'
+>>> str1[8:17]
+'Universit'
+>>> str1[8:18]
+'University'
+>>> str1[8:20]
+'University'
+</pre>
 
