@@ -42,4 +42,34 @@ IndexError: string index out of range
 >>> str1[8:20]
 'University'
 </pre>
+# Finding the length of a string
+<pre>
+len(string)
+</pre>
+* It takes string as the parameter.
+* It returns an integer which is the length of the string.
+<pre>
+>>> str1
+'Karunya University'
+>>> len(str1)
+18
+</pre>
+# Task
+<pre>
+Assume that the variable str1 refers to the string “Karunya University Welcomes you”. Write the values of the following expressions:
+</pre>
+* data[2]
+* data[-1]
+* len(data)
+* data[0:8]
+<pre>
+Assume that the variable data refers to the string “Karunya University Welcomes you”. Write the expressions that perform the following tasks:
+</pre>
+* Extract the substring “Univ” from str1
+* Truncate the extension “ya” from str1
+* Extract the character at the middle position from str1
+<pre>
+Assume that the variable myString refers to a str1. Write a code segment that uses a loop to print the characters of the string in reverse order.
+</pre>
+
 
