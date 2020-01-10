@@ -92,10 +92,26 @@ index.php
 login.php
 print_employee.php
 </pre>
-
-### Task
+### Data Encryption
+* data encryption to protect information transmitted on networks. 
+* Some application protocols have been updated to include secure versions that use data encryption.
+* Examples of such versions are FTPS and HTTPS, which are secure versions of FTP and HTTP for file transfer and Web page transfer, respectively.
+* The sender encrypts a message by translating it to a secret code, called a cipher text. 
+* At the other end, the receiver decrypts the cipher text back to its original plaintext form. 
+* Both parties to this transaction must have at their disposal one or more keys that allow them to encrypt and decrypt messages.
+* recap the ord and chr functions
 <pre>
-Assume that the variable myString refers to a string "Help Others". Write a code seg-
-ment that uses a loop to print the characters of the string in reverse order.
+>>> chr(65)
+'A'
+>>> ord('A')
+65
+</pre>
+### Task
+* Refer [Caesar cipher here.](https://www.instructables.com/id/Basics-of-Cryptography-Caesar-Cipher/)
+<pre>
+The next two Python scripts implement Caesar cipher methods for any
+strings that contain lowercase letters and for any distance values between 0 and
+26. Recall that the ord function returns the ordinal position of a character value
+in the ASCII sequence, whereas chr is the inverse function.
 </pre>
 
