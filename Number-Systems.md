@@ -5,4 +5,6 @@
 * computer scientists often use other number systems, such as octal (base eight) and hexadecimal (base 16) as shorthand for these numbers.
 * To identify the system being used, you attach the base as a subscript to the number.
 ![](https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/number-sys/numer-base.png)
+* write a python program to produce the following output
+![](https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/number-sys/dec-bin.png)
 
