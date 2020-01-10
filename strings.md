@@ -114,4 +114,29 @@ strings that contain lowercase letters and for any distance values between 0 and
 26. Recall that the ord function returns the ordinal position of a character value
 in the ASCII sequence, whereas chr is the inverse function.
 </pre>
+* Guidelines 
+<pre>
+>>> text="bomb"
+>>> for ch in text:
+...     print(ord(ch))
+... 
+98
+111
+109
+98
+</pre>
+
+<pre>
+>>> ord('a')
+97
+>>> dist = 1
+>>> cipher_value = ord('a') + dist
+>>> print(chr(cipher_value))
+b
+</pre>
+* Note : if cipher_value > ord('z') how to calculate cipher value
+<pre>
+cipher_value = ord('a') + dist - (ord('z') - "ord value of the char" + 1 )
+</pre>
+
 
