@@ -13,6 +13,7 @@ if the decimal number is zero then print 0
 remainder ->> use %
 division > use  //
 create a string and keep on adding each remainder 
-use format string to produce the output > decimal "%d", exam "%3d", string use > "%s", example "%7s"
+use format string to produce the output > decimal "%d", exam "%3d", 
+string use > "%s", example "%7s"
 </pre>
 
