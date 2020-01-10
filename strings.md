@@ -177,3 +177,12 @@ chr(cipher_val)
 <pre>
 do it yourself
 </pre> 
+
+* Exercises
+<pre>
+Write the encrypted text of each of the following words using a Caesar
+cipher with a distance value of 3:
+* python
+* cloud
+* virtualization
+</pre>
