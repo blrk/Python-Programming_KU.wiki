@@ -147,8 +147,17 @@ cipher_value = ord('a') + dist - (ord('z') - "ord value of the char" + 1 )
 >>> print(chr(cipher_value))
 a
 </pre>
-* Example code encrypt.py
+* Develop a code encrypt.py to read a text in lower case from the user and distance
 <pre>
-
+do it yourself
 </pre>
-
+* decrypt guidelines
+<pre>
+>>> dist = 1
+>>> ord('b')
+98
+>>> ord_val = ord('b') - dist
+>>> chr(ord_val)
+'a'
+</pre>
+ 
