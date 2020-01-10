@@ -6,7 +6,7 @@
 * positions of a string’s characters are numbered from 0, on the left, to the length of the string minus 1, on the right.
 ![](https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/str/strmem.png)
 
-# The Subscript Operator
+## The Subscript Operator
 * can access any of the characters in a string
 * just want to inspect one character at a given position without visiting them all
 <pre>
@@ -21,7 +21,7 @@ Traceback (most recent call last):
 IndexError: string index out of range
 >>> 
 </pre>
-# Slicing for Substrings
+## Slicing for Substrings
 * Python’s subscript operator to obtain a substring through a process called slicing. 
 * To extract a substring, the programmer places a colon ( : ) in the subscript. 
 * An integer value can appear on either side of the colon
@@ -42,7 +42,7 @@ IndexError: string index out of range
 >>> str1[8:20]
 'University'
 </pre>
-# Finding the length of a string
+## Finding the length of a string
 <pre>
 len(string)
 </pre>
@@ -71,7 +71,7 @@ Assume that the variable data refers to the string “Karunya University Welcome
 <pre>
 Assume that the variable myString refers to a str1. Write a code segment that uses a loop to print the characters of the string in reverse order.
 </pre>
-# Testing for a Substring with the in Operator
+## Testing for a Substring with the in Operator
 * you might want to separate filenames with a .php extension
 * a slice can be used for this but
 * in operator in python is more simpler
