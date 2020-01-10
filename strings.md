@@ -93,4 +93,9 @@ login.php
 print_employee.php
 </pre>
 
+### Task
+<pre>
+Assume that the variable myString refers to a string "Help Others". Write a code seg-
+ment that uses a loop to print the characters of the string in reverse order.
+</pre>
 
