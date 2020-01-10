@@ -186,3 +186,5 @@ cipher with a distance value of 3:
 * cloud
 * virtualization
 </pre>
+### String Methods
+* Text processing involves many different operations on strings.
