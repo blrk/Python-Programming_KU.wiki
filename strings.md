@@ -173,3 +173,7 @@ chr(cipher_val)
 >>> chr(cipher_val)
 'z'
 </pre>
+* Develop a code decrypt.py to read a cipher lower case from the user and distance and produce the original chars
+<pre>
+do it yourself
+</pre> 
