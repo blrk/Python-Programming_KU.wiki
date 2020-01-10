@@ -190,3 +190,13 @@ cipher with a distance value of 3:
 * Text processing involves many different operations on strings.
 * Following are the string methods
 ![](https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/str/str_methods.png)
+* Exercises
+<pre>
+Assume that the variable data refers to the string “Python rules!” .
+Use a string method from Table 4.2 to perform the following tasks:
+* Obtain a list of the words in the string.
+* Convert the string to uppercase.
+* Locate the position of the string “rules” .
+* Replace the exclamation point with a question mark.
+</pre>
+
