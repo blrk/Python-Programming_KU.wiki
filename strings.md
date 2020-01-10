@@ -188,3 +188,5 @@ cipher with a distance value of 3:
 </pre>
 ### String Methods
 * Text processing involves many different operations on strings.
+* Following are the string methods
+![](https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/str/str_methods.png)
