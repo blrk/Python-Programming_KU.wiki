@@ -139,4 +139,16 @@ b
 cipher_value = ord('a') + dist - (ord('z') - "ord value of the char" + 1 )
 </pre>
 
+<pre>
+>>> cipher_value = ord('z') + dist
+>>> print(chr(cipher_value))
+{
+>>> cipher_value = ord('a') + dist - (ord('z') - (ord('z')) + 1 )
+>>> print(chr(cipher_value))
+a
+</pre>
+* Example code encrypt.py
+<pre>
+
+</pre>
 
