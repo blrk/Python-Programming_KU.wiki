@@ -71,5 +71,26 @@ Assume that the variable data refers to the string “Karunya University Welcome
 <pre>
 Assume that the variable myString refers to a str1. Write a code segment that uses a loop to print the characters of the string in reverse order.
 </pre>
+# Testing for a Substring with the in Operator
+* you might want to separate filenames with a .php extension
+* a slice can be used for this but
+* in operator in python is more simpler
+* When used with strings, the left operand of in is a target substring, and the right operand is the string to be searched. 
+* The operator in returns True if the target string is somewhere in the search string, or False otherwise. 
+* The next code segment shown below traverses a list of filenames and prints just the filenames that have a .php
+extension
+<pre>
+>>> myFiles = ["index.php", "data.txt", "emp.exe","login.php","print_employee.php"]
+>>> for filename in myFiles:
+...     if ".php" in filename:
+...             print(filename)
+... 
+</pre>
+* output 
+<pre>
+index.php
+login.php
+print_employee.php
+</pre>
 
 
