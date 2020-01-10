@@ -178,7 +178,7 @@ chr(cipher_val)
 do it yourself
 </pre> 
 
-* Exercises
+* Exercise
 <pre>
 Write the encrypted text of each of the following words using a Caesar
 cipher with a distance value of 3:
