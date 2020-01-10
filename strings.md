@@ -160,4 +160,16 @@ do it yourself
 >>> chr(ord_val)
 'a'
 </pre>
- 
+* if cipher val < ord('a') do the calculation in the following way
+<pre>
+cipher_val = ord('z') - (dist - (ord('a') - 'ord value of char' + 1))
+chr(cipher_val)
+</pre> 
+
+<pre>
+>>> ord_val = ord('a')
+>>> dist = 1
+>>> cipher_val = ord('z') - (dist - (ord('a') - ord_val + 1) )
+>>> chr(cipher_val)
+'z'
+</pre>
