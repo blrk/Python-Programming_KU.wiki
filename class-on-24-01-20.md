@@ -1,5 +1,28 @@
 ### Defining Simple Functions
 <pre>
+def greetings():
+    print("welcome")
+
+#fun call
+greetings()
+
+(base) blrk@rk-lpc:~/python-class> python3.7 fun1.py 
+welcome
+</pre>
+### function with one argument 
+<pre>
+def greetings(name):
+    print("welcome " + name)
+
+#fun call
+fname = input("Give your first name:")
+greetings(fname)
+
+(base) blrk@rk-lpc:~/python-class> python3.7 fun2.py 
+Give your first name:John
+welcome John
+</pre>
+<pre>
 >>> def sum(a, b):
 ...     return a + b
 ... 
