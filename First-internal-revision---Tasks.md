@@ -14,7 +14,7 @@
 * find the output of 45 / 2
 * find the output of 45 // 2 
 * Assume the st1="welcome". what is the out of print("Ram" + st1[3:])
-* assume that the list has some values l2=[12,34,56,78,8,23,1]. what is the output of print(l2[3:]), print(l2[3:-1]), and print(l2[3:-1:-1])
+* assume that the list has some values l2=[12,34,56,78,8,23,1]. what is the output of print(l2[3:]), print(l2[3:-1]), and print(l2[3: -1: -1])
 * d1 = {'a': 100, 'b': 200, 'c':300} . Give output of d1.get('a'), d1.pop('c')  and print(d1)
 
 
