@@ -5,7 +5,7 @@
 ... 
 >>> sum(1,2)
 3
-<pre>
+</pre>
 
 ### main function
 <pre>
