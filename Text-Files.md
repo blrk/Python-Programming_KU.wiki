@@ -45,3 +45,6 @@ f.close()
 <pre>
 f = open("profile.txt", "w")
 </pre>
+
+### strip() method
+* string method strip to remove the newline
