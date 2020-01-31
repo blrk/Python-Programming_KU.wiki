@@ -16,11 +16,6 @@
 "x" - Create - Creates the specified file, returns an error if the file exists
 </pre>
 
-### Writing Text to a File
-<pre>
-f = open("profile.txt", "w")
-</pre>
-
 ### Read the whole contents of the file
 <pre>
 f = open("profile.txt", "r")
@@ -31,4 +26,22 @@ print(f.read())
 <pre>
 f = open("profile.txt", "r")
 print(f.read(5))
+</pre>
+
+### Read Lines
+<pre>
+f = open("profile.txt", "r")
+print(f.readline())
+</pre>
+
+### Close Files
+<pre>
+f = open("profile.txt", "r")
+print(f.readline())
+f.close()
+</pre>
+
+### Writing Text to a File
+<pre>
+f = open("profile.txt", "w")
 </pre>
