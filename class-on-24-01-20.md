@@ -22,6 +22,17 @@ greetings(fname)
 Give your first name:John
 welcome John
 </pre>
+### add two numbers using function
+<pre>
+def add(a, b):
+    return(a + b)
+
+print("sum is :", add(10,20))
+
+(base) blrk@rk-lpc:~/python-class> python3.7 fun3.py 
+sum is : 30
+</pre>
+### function do it in command line
 <pre>
 >>> def sum(a, b):
 ...     return a + b
@@ -29,8 +40,19 @@ welcome John
 >>> sum(1,2)
 3
 </pre>
+### demo of main function - simple
+<pre>
+def main():
+    print("main is called")
 
-### main function
+# entry point 
+main()
+
+(base) blrk@rk-lpc:~/python-class> python3.7 fun4.py 
+main is called
+</pre>
+
+### more functions and main function 
 <pre>
 def main():
     print("Main execution started")
