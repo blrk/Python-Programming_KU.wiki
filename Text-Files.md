@@ -48,3 +48,5 @@ f = open("profile.txt", "w")
 
 ### strip() method
 * string method strip to remove the newline
+### split() method
+* string method split to obtain a list of the strings representing integers
