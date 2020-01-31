@@ -18,5 +18,17 @@
 
 ### Writing Text to a File
 <pre>
-f = open("demofile.txt", "w")
+f = open("profile.txt", "w")
+</pre>
+
+### Read the whole contents of the file
+<pre>
+f = open("profile.txt", "r")
+print(f.read())
+</pre>
+
+### Read Only Parts of the File
+<pre>
+f = open("profile.txt", "r")
+print(f.read(5))
 </pre>
