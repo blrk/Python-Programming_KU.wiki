@@ -108,3 +108,42 @@ f.close()
 (base) blrk@rk-lpc:~/python-class/files> python file6.py 
 sum is: 41
 </pre>
+
+### using spilt() function to remove spaces and separate as words
+<pre>
+(base) blrk@rk-lpc:~/python-class/files> cat num.txt 
+1 2 3 4 5
+
+# reading
+f = open("num.txt",'r')
+s = 0
+for data in f:
+    mylist = data.split()
+    for n in mylist:
+        num = int(n)
+        s = s + num
+print("sum is:",s)
+f.close()
+
+(base) blrk@rk-lpc:~/python-class/files> python file7.py 
+sum is: 15
+</pre>
+
+### Working with Lists
+* list is s group of values
+<pre>
+>>> list1 = [1,2,3,4,5]
+>>> list1
+[1, 2, 3, 4, 5]
+
+>>> list2 = list(range(1,5))
+>>> list2
+[1, 2, 3, 4]
+>>> list3 = list(range(0,10))
+>>> list3
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+>>> fruits = ["apple", "orange", "mango"]
+>>> fruits
+['apple', 'orange', 'mango']
+</pre>
