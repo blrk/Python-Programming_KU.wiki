@@ -22,8 +22,12 @@
 ### Text-Analysis Program
 * main function
 * * countSentences: i/p: string o/p: int
-** countWords: i/p : string o/p : int
-
+* * countWords: i/p : string o/p : int
+### Recursive Functions
+* subproblems can all be solved by using the same function. 
+* This design strategy is called recursive design, and the resulting functions are called recursive functions.
+### Do it yourself
+* Create a function named printRange. It takes 2 int values as parameter. The first parameter must be lesser than the second tetrameter. Inside the function write a code to increment first param and print it. Continue this operation until the first parameter <= the second parameter.  
 
 ***
 
