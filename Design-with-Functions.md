@@ -31,6 +31,43 @@
 * Perform the above task using a recursive function
 * Create a recursive function to find the factorial of a number. 
 * Print a fibonacci series of the given number using recursive function
+### Infinite Recursion
+* function can (theoretically) continue executing forever, a situation known as infinite recursion
+* arises when the programmer fails to specify the base case or to reduce the size of the problem in a way that terminates the recursive process
+* Python virtual machine eventually runs out of memory resources to manage the process, so it halts execution with
+an error message
+* copy and run the following code
+<pre>
+def runForever(x):
+    if x > 0:
+        runForever(x)
+    else:
+        runForever(x-1)
+
+runForever(2)
+
+Output:
+(base) blrk@rk-lpc:~/python/fun> python runForever.py 
+Traceback (most recent call last):
+  File "runForever.py", line 7, in <module>
+    runForever(2)
+  File "runForever.py", line 3, in runForever
+    runForever(x)
+  File "runForever.py", line 3, in runForever
+    runForever(x)
+  File "runForever.py", line 3, in runForever
+    runForever(x)
+  [Previous line repeated 995 more times]
+  File "runForever.py", line 2, in runForever
+    if x > 0:
+RecursionError: maximum recursion depth exceeded in comparison
+</pre>
+### The Costs and Benefits of Recursion
+* Python virtual machine, must devote some overhead to recursive function calls. 
+* At program startup, the PVM reserves an area of memory named a call stack. For each call of a function, the PVM must allocate on the call stack a small chunk of memory called a stack frame. 
+* In that frame the system places the values of the arguments and the return address for the particular function call.
+* Space for the function call’s return value is also reserved in its stack frame. 
+* When a call returns or completes its execution, the return address is used to locate the next instruction in the caller’s code, and the memory for the stack frame is deallocated.
 
 ***
 
