@@ -30,6 +30,7 @@
 * Create a function named printRange. It takes 2 int values as parameter. The first parameter must be lesser than the second tetrameter. Inside the function write a code to increment first param and print it. Continue this operation until the first parameter <= the second parameter.  
 * Perform the above task using a recursive function
 * Create a recursive function to find the factorial of a number. 
+* Print a fibonacci series of the given number using recursive function
 
 ***
 
