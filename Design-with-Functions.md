@@ -22,6 +22,8 @@
 ### Text-Analysis Program
 * main function
 * * countSentences: i/p: string o/p: int
+** countWords: i/p : string o/p : int
+
 
 ***
 
