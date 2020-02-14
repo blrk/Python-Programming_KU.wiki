@@ -21,8 +21,8 @@
 * it is known as a process known as problem decomposition
 ### Text-Analysis Program
 * main function
-  * * countSentences: i/p: string o/p: int
-  * * countWords: i/p : string o/p : int
+  * countSentences: i/p: string o/p: int
+  * countWords: i/p : string o/p : int
 ### Recursive Functions
 * subproblems can all be solved by using the same function. 
 * This design strategy is called recursive design, and the resulting functions are called recursive functions.
