@@ -15,3 +15,8 @@
 * use this link <a href="https://datalab.karunya.edu/"> https://datalab.karunya.edu/ </a>
 * Note : The above environment is available when you are connected to KITS network.
 * Python Tutorial - Tutorialspoint <a href="https://www.tutorialspoint.com/execute_python_online.php">Execute Python Online </a>
+* Python 3 - Repl.it <a href="https://repl.it/@enaard/Python-3">Run python program</a>
+* PythonAnywhere <a href="https://www.pythonanywhere.com/try-ipython/"> Try IPython from your Browser</a>
+* Ideone.com <a href="https://ideone.com/"> online compiler and debugging</a>
+* Hackerearth <a href="https://www.hackerearth.com/login/?next=/practice-onboarding/welcome-to-online-programming-1/"> Log in needed</a>
+*  Hackerearth <a href="https://www.jdoodle.com/python3-programming-online/"> Online Python 3 IDE</a>
