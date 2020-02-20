@@ -150,6 +150,22 @@ IndexError: list index out of range
 >>> list(filter(even, range(10)))
 [0, 2, 4, 6, 8]
 </pre>
+### Reducing
+* list of values and repeatedly apply a function to accumulate a single data value.
+<pre>
+>>> l1 = list(range(1,11))
+>>> l1
+[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+>>> def add(x, y): return x + y
+... 
+>>> reduce
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+NameError: name 'reduce' is not defined
+>>> from functools import reduce
+>>> reduce(add,l1)
+55
+</pre>
 ***
 
 Ref : Kenneth A. Lambert, Martin Osborne, “Fundamentals of Python: First Programs, Cengage Learning”, second edition, 2018, ISBN 13:978-1337560092
