@@ -105,6 +105,16 @@ Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
 IndexError: list index out of range
 </pre>
+* Passing a function as an argument AND return function 
+<pre>
+>>> def fun1(farg, darg):
+...     return farg(darg)
+... 
+>>> fun1(abs,-5)
+5
+>>> fun1(math.sqrt,5)
+2.23606797749979
+</pre>
 ***
 
 Ref : Kenneth A. Lambert, Martin Osborne, “Fundamentals of Python: First Programs, Cengage Learning”, second edition, 2018, ISBN 13:978-1337560092
