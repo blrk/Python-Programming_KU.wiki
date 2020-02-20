@@ -115,6 +115,20 @@ IndexError: list index out of range
 >>> fun1(math.sqrt,5)
 2.23606797749979
 </pre>
+### Mapping
+* applies a function to each value in a sequence and returns a new sequence of the results
+* example :- list, a tuple, or a string
+<pre>
+>>> str1 = ["123", "456", "789"]
+>>> str1
+['123', '456', '789']
+>>> map(int str1)
+>>> map(int, str1)
+<map object at 0x7f8c5b4b7ba8>
+>>> str2 = list(map(int, str1))
+>>> str2
+[123, 456, 789]
+</pre>
 ***
 
 Ref : Kenneth A. Lambert, Martin Osborne, “Fundamentals of Python: First Programs, Cengage Learning”, second edition, 2018, ISBN 13:978-1337560092
