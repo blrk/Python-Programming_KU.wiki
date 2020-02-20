@@ -136,6 +136,20 @@ IndexError: list index out of range
 >>> str2
 [123, 456, 789]
 </pre>
+### Filtering
+* a function called a predicate is applied to each value in a list. 
+* If the predicate returns True , the value passes the test and is added to a filter object  
+* Otherwise, the value is dropped from consideration.
+<pre>
+>>> list(range(10))
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+>>> list(range(1, 10))
+[1, 2, 3, 4, 5, 6, 7, 8, 9]
+>>> def even(n): return n % 2 == 0
+... 
+>>> list(filter(even, range(10)))
+[0, 2, 4, 6, 8]
+</pre>
 ***
 
 Ref : Kenneth A. Lambert, Martin Osborne, “Fundamentals of Python: First Programs, Cengage Learning”, second edition, 2018, ISBN 13:978-1337560092
