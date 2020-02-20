@@ -119,6 +119,13 @@ IndexError: list index out of range
 * applies a function to each value in a sequence and returns a new sequence of the results
 * example :- list, a tuple, or a string
 <pre>
+>>> tup1 = (1,2,3,4)
+>>> tup1
+(1, 2, 3, 4)
+>>> l1 = list(tup1)
+>>> l1
+[1, 2, 3, 4]
+
 >>> str1 = ["123", "456", "789"]
 >>> str1
 ['123', '456', '789']
