@@ -92,6 +92,19 @@ NameError: name 'sqrt' is not defined
 2.23606797749979
 </pre>
 * stored in data structures such as lists and dictionaries.
+<pre>
+>>> myfun = [abs, math.sqrt]
+>>> myfun
+[<built-in function abs>, <built-in function sqrt>]
+>>> myfun[1] (5)
+2.23606797749979
+>>> myfun[0] (-5)
+5
+>>> myfun[2] (-5)
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+IndexError: list index out of range
+</pre>
 ***
 
 Ref : Kenneth A. Lambert, Martin Osborne, “Fundamentals of Python: First Programs, Cengage Learning”, second edition, 2018, ISBN 13:978-1337560092
