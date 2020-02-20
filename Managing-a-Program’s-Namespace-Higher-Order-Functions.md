@@ -65,7 +65,33 @@ x: 21
 * Missing values can be taken from the the function definition
 * for example def fun1(x, y=10), when we call fun1() x can't be skipped but y can be.
 * Create code for to perform the following task define a function which takes args as name, emailid, subscribe. the scbscribe parameter should be initialized with 'y'. Check the function execution by passing 'n' to default argument and do not pass it. 
-
+### Higher-Order Functions
+* a higher-order function expects a function and a set of data values as arguments.
+* A higher order function separates the task of transforming each data value from the logic of accumulating the 
+results.
+### Functions as First-Class Data Objects
+* can be assigned to variables
+* passed as arguments to other functions
+* returned as the values of other functions
+<pre>
+>>> abs
+<built-in function abs>
+>>> sqrt
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+NameError: name 'sqrt' is not defined
+>>> f1 =  abs
+>>> f1(-5)
+5
+>>> import math
+>>> math.sqrt
+<built-in function sqrt>
+>>> math.sqrt(5)
+2.23606797749979
+>>> math.sqrt(abs(-5))
+2.23606797749979
+</pre>
+* stored in data structures such as lists and dictionaries.
 ***
 
 Ref : Kenneth A. Lambert, Martin Osborne, “Fundamentals of Python: First Programs, Cengage Learning”, second edition, 2018, ISBN 13:978-1337560092
