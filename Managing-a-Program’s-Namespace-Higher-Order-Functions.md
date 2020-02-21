@@ -166,6 +166,43 @@ NameError: name 'reduce' is not defined
 >>> reduce(add,l1)
 55
 </pre>
+### Anonymous Functions - Using lambda
+* A lambda is an anonymous function. 
+* It has no name of its own, but contains the names of its arguments as well as a single expression. 
+* When the lambda is applied to its arguments, its expression is evaluated, and its value is returned.
+* Syntax
+<pre>
+lambda <argname-1,...,argname-n>:<expression>
+</pre>
+* example 1 - add 2 numbers 
+<pre>
+>>> s = lambda a: a + 5
+>>> print(s(2))
+7
+</pre>
+* example 2 - add 2 numbers 
+<pre>
+>>> s = lambda a, b: a + b
+>>> print(s(2,3))
+5
+</pre>
+* example 3 - return lambda function
+<pre>
+>>> def doubleX(a):
+...     return lambda x: x * a
+... 
+>>> double = doubleX(5)
+>>> print(double(2))
+10
+</pre>
+* example 4 - use reduce using lambda
+<pre>
+>>> from functools import reduce
+>>> l1 = [1,2,3,4,5]
+[1, 2, 3, 4, 5]
+>>> reduce(lambda x, y: x + y, l1)
+15
+</pre>
 ***
 
 Ref : Kenneth A. Lambert, Martin Osborne, “Fundamentals of Python: First Programs, Cengage Learning”, second edition, 2018, ISBN 13:978-1337560092
