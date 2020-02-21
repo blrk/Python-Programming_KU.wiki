@@ -65,7 +65,7 @@ x: 21
 * Missing values can be taken from the the function definition
 * for example def fun1(x, y=10), when we call fun1() x can't be skipped but y can be.
 * Create code for to perform the following task define a function which takes args as name, emailid, subscribe. the scbscribe parameter should be initialized with 'y'. Check the function execution by passing 'n' to default argument and do not pass it. 
-### Higher-Order Functions
+## Higher-Order Functions
 * a higher-order function expects a function and a set of data values as arguments.
 * A higher order function separates the task of transforming each data value from the logic of accumulating the 
 results.
@@ -203,6 +203,8 @@ lambda <argname-1,...,argname-n>:<expression>
 >>> reduce(lambda x, y: x + y, l1)
 15
 </pre>
+### Creating Jump Tables
+
 ***
 
 Ref : Kenneth A. Lambert, Martin Osborne, “Fundamentals of Python: First Programs, Cengage Learning”, second edition, 2018, ISBN 13:978-1337560092
