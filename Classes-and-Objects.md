@@ -76,6 +76,31 @@ obj1.printNumber()
 (base) blrk@rk-lpc:~/python> python class3.py 
 value of x: 10
 </pre>
+### _ _ str()_ _ method
+* The __str__ method is useful for a string representation of the object, either when someone codes in str(your_object), or even when someone might do print(your_object). 
+* The __str__ method is one that should be the most human-readable possible, yet also descriptive of that exact object.
+<pre>
+class Person:
+  
+    def __init__(self, name,age):
+        self.name = name
+        self.age = age
+
+    def printPerson(self):
+        print("name :", self.name, "\n","age:",self.age)
+
+    def __str__(self):
+        return "name: " + self.name + " age: ", self.age
+
+obj1 = Person("blrk", 12)
+obj1.printPerson()
+print(obj1.__str__())
+
+(base) blrk@rk-lpc:~/python> python class4.py 
+name : blrk 
+ age: 12
+('name: blrk age: ', 12)
+</pre>
 
 
 
