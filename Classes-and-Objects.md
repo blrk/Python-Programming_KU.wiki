@@ -54,6 +54,28 @@ value of x: 10
 * We do not give a value for this parameter when we call the method, Python provides it.
 * If we have a method which takes no arguments, then we still have to have one argument.
 * It does not have to be named self , you can call it whatever you like
+### __init__ method
+* The _ _init_ _ method is similar to constructors in C++ and Java. 
+* Constructors are used to initialize the object’s state. 
+* work like methods, a constructor also contains collection of statements that are executed at time of Object creation. 
+* It is run as soon as an object of a class is instantiated. 
+* The method is useful to do any initialization you want to do with your object.
+* example 3 - using init / constructors
+<pre>
+class Number:
+    
+    def __init__(self, a):
+        self.x = a
+
+    def printNumber(self):
+        print("value of x:", self.x)
+
+obj1 = Number(10)
+obj1.printNumber()
+
+(base) blrk@rk-lpc:~/python> python class3.py 
+value of x: 10
+</pre>
 
 
 
