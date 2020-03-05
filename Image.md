@@ -59,3 +59,42 @@ JPEG
 220
 220
 </pre>
+### Save image 
+<pre>
+from PIL import Image
+
+im1 = Image.open("lena.jpeg")
+im1.save("duplicate_lena.jpeg")
+</pre>
+* Output
+* leena3
+### Changing the Image Size
+<pre>
+from PIL import Image
+
+im1 = Image.open("lena.jpeg")
+im1.save("duplicate_lena.jpeg")
+print("size of original Leena JPEG image", im1.size)
+im2 = im1.resize((220,110))
+im2.save("leena-resized.jpeg")
+print("size of original Leena JPEG image", im2.size)
+</pre>
+* Output
+<pre>
+runfile('/home/blrk/python/image/resize.py', wdir='/home/blrk/python/image')
+size of original Leena JPEG image (220, 220)
+size of original Leena JPEG image (220, 110)
+</pre>
+### Rotate the image
+* rotate(angle) - This method returns a copy of this image, rotated the given number of degrees clockwise(negative angle) or counter clockwise(positive angle) around its centre.
+<pre>
+from PIL import Image
+import matplotlib.pyplot as plt
+im1 = Image.open("lena.jpeg")
+rotated_im = im1.rotate(-90)
+plt.imshow(rotated_im)
+</pre>
+* Output
+*leena4
+
+
