@@ -24,4 +24,12 @@
 ### The Properties of Images
 * The coordinates of the pixels in this two-dimensional grid range from (0, 0) at the upper-left corner of an image to (width - 1, height - 1) at the lower-right corner, where width and height are the image’s dimensions in pixels.
 ### PIL - Image processing Library in python 
+### open and show an image
+<pre>
+from PIL import Image
 
+im1 = Image.open("lena_gray.gif")
+im1.show()
+</pre>
+* output
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/leena1.png" />
