@@ -10,14 +10,18 @@
 * TIFF (Tag Image File Format)
 ### Image-Manipulation Operations
 * Image-manipulation programs either transform the information in the pixels or alter the arrangement of the pixels in the image.
-** Rotate an image
-** Convert an image from color to grayscale
-** Apply color filtering to an image
-** Highlight a particular area in an image
-** Blur all or part of an image
-** Sharpen all or part of an image
-** Control the brightness of an image
-** Perform edge detection on an image
-** Enlarge or reduce an image’s size
-** Apply color inversion to an image
-** Morph an image into another image
+* Rotate an image
+* Convert an image from color to grayscale
+* Apply color filtering to an image
+* Highlight a particular area in an image
+* Blur all or part of an image
+* Sharpen all or part of an image
+* Control the brightness of an image
+* Perform edge detection on an image
+* Enlarge or reduce an image’s size
+* Apply color inversion to an image
+* Morph an image into another image
+### The Properties of Images
+* The coordinates of the pixels in this two-dimensional grid range from (0, 0) at the upper-left corner of an image to (width - 1, height - 1) at the lower-right corner, where width and height are the image’s dimensions in pixels.
+### PIL - Image processing Library in python 
+
