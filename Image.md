@@ -32,4 +32,4 @@ im1 = Image.open("lena_gray.gif")
 im1.show()
 </pre>
 * output
-<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/leena1.png" />
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/leena1.png" height=200 width=200/>
