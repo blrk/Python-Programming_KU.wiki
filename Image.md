@@ -41,3 +41,21 @@ plt.imshow(im1)
 </pre>
 * Output
 *leena2
+### Image Properties - how to access it
+<pre>
+from PIL import Image
+
+im1 = Image.open("lena.jpeg")
+print(im1.format)
+print(im1.size)
+print(im1.width)
+print(im1.height)
+</pre>
+* Output -- Spyder IDE
+<pre>
+runfile('/home/blrk/python/image/image_properties.py', wdir='/home/blrk/python/image')
+JPEG
+(220, 220)
+220
+220
+</pre>
