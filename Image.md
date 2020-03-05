@@ -27,9 +27,17 @@
 ### open and show an image
 <pre>
 from PIL import Image
-
 im1 = Image.open("lena_gray.gif")
 im1.show()
 </pre>
 * output
 <img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/leena1.png" height=300 width=300/>
+### plot an image using matplotlib.pyplot
+<pre>
+from PIL import Image
+import matplotlib.pyplot as plt
+im1 = Image.open("lena.jpeg")
+plt.imshow(im1)
+</pre>
+* Output
+*leena2
