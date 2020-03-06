@@ -88,6 +88,8 @@ obj1.display()
 runfile('/home/blrk/python/derived/protected.py', wdir='/home/blrk/python/derived')
 X: 10
 </pre>
+### private 
+* 
 ### Different forms of Inheritance
 * **Single inheritance:** When a child class inherits from only one parent class, it is called as single inheritance. 
 * **Multiple inheritance:** When a child class inherits from multiple parent classes, it is called as multiple inheritance.
