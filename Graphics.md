@@ -38,7 +38,9 @@ pen.screen.bgcolor('orange')
 turtle.done()
 </pre>
 * output
-* t2
+
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/t2.png" width="500" height="500">
+
 ### Changing direction of turtle	
 * turtle.setheading(angle): Sets the orientation of the	turtle to angle.
 * common directions in	degrees: 0	(east),	90	(north),	180	(west),	270	(south).
@@ -75,7 +77,9 @@ pen.backward(100)
 turtle.done()
 </pre>
 * output
-* t3
+
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/t3.png" width="500" height="500">
+
 *Example-Drawing Square
 <pre>
 import turtle
@@ -97,7 +101,9 @@ pen.left(90) # change direction
 turtle.done()
 </pre>
 * output
-* t4
+
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/t4.png" width="500" height="500">
+
 * Example-Drawing Square -using for loop
 <pre>
 import turtle
@@ -110,7 +116,9 @@ for i in range(no_side):
 turtle.done()
 </pre>
 * output
-* t4
+
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/t5.png" width="500" height="500">
+
 ### To hide the turtle arrow mark
 * To make the turtle arrow mark invisible 
 * hideturtle() method can be used
@@ -127,7 +135,9 @@ pen.hideturtle()
 turtle.done()
 </pre>
 * output
-* t5
+
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/t5.png" width="500" height="500">
+
 ### Changing turtle pen color - draw in different colour
 * pencolor(color) method is used to change the pen color
 * color – color names or RGB values (0,0,0) to (255,255).
@@ -156,7 +166,9 @@ pen.left(90) # change direction
 turtle.done()
 </pre>
 * output
-* t6
+
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/t6.png" width="500" height="500">
+
 ### To fill color
 * The following methods used to fill colors
 * fillcolor() – to set the filling color
@@ -180,7 +192,9 @@ pen.hideturtle()
 turtle.done()
 </pre>
 * output
-* t7
+
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/t7.png" width="500" height="500">
+
 ### Drawing a Circle
 * circle() method needs to be used
 * example
@@ -195,7 +209,9 @@ pen.end_fill()
 turtle.done()
 </pre>
 * output
-* t8
+
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/t8.png" width="500" height="500">
+
 ### Drawing Star
 * example
 <pre>
@@ -213,7 +229,9 @@ st.hideturtle()
 turtle.done()
 </pre>
 * output
-* t9
+
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/t9.png" width="500" height="500">
+
 ### Create some interesting design
 <pre>
 import turtle
@@ -227,4 +245,6 @@ des.hideturtle()
 turtle.done()
 </pre>
 * output
-* t10
+
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/t10.png" width="500" height="500">
+
