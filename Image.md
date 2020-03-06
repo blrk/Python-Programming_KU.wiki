@@ -31,7 +31,9 @@ im1 = Image.open("lena_gray.gif")
 im1.show()
 </pre>
 * output
+
 ![](https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/leena1.png)
+
 ### plot an image using matplotlib.pyplot
 <pre>
 from PIL import Image
