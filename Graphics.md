@@ -26,4 +26,17 @@ turtle.done()
 </pre>
 * output
 * t1
-### 
+### Manipulating a Turtle’s Screen
+* Changing background color of window screen
+<pre>
+import turtle
+
+pen = turtle.Turtle()
+pen.screen.bgcolor('orange')
+turtle.done()
+</pre>
+* output
+* t2
+### Changing direction of turtle	
+* turtle.setheading(angle): Sets the orientation of the	turtle to angle.
+* common directions in	degrees: 0	(east),	90	(north),	180	(west),	270	(south).
