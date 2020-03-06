@@ -30,13 +30,13 @@ turtle.done()
 
 ### Manipulating a Turtle’s Screen
 * Changing background color of window screen
-<pre>
+```python
 import turtle
 
 pen = turtle.Turtle()
 pen.screen.bgcolor('orange')
 turtle.done()
-</pre>
+```
 * output
 
 <img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/t2.png" width="500" height="500">
