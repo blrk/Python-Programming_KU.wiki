@@ -9,6 +9,9 @@
 class < new class name > ( < existing class name > ):
 ```
 ### Python - public, private and protected Access Modifiers
+### public modifier
+* Public members are accessible from outside the class. 
+* The object of the same class is required to invoke a public method.
 ```python
 class Person:       
     def __init__(self, id, name):
@@ -24,6 +27,66 @@ print(p.name)  # accessible outside the class
 runfile('/home/blrk/python/derived/visibility-mod.py', wdir='/home/blrk/python/derived')
 101
 blrk
+</pre>
+### Protected modifier
+* Protected members of a class are accessible from within the class and are also available to its sub-classes. 
+* No other environment is permitted access to it. 
+* This enables specific resources of the parent class to be inherited by the child class.
+```python
+class Person:         
+    def __init__(self, id, name):
+        self._id = id     #protected member
+        self._name = name #protected member
+        
+p = Person(101,"blrk")
+print(p.id)    # not accessible outside the class
+print(p.name)  # not accessible outside the class
+```
+*Output
+<pre>
+  File "/home/blrk/python/derived/visibility-mod.py", line 7, in <module>
+    print(p.id)    # not accessible outside the class
+AttributeError: 'Person' object has no attribute 'id'
+</pre>
+* Access Scope for protected (inside the class)
+```python
+class Person:         
+    def __init__(self, id, name):
+        self._id = id     #protected member
+        self._name = name #protected member
+    
+    def printPerson(self):
+        print("Id:",self._id) #accessible inside the class
+        print("Name:",self._name)
+        
+p = Person(101,"blrk")
+p.printPerson()
+```
+<pre>
+runfile('/home/blrk/python/derived/visibility-mod.py', wdir='/home/blrk/python/derived')
+Id: 101
+Name: blrk
+</pre>
+* Access Scope for protected (derived class)
+```python
+class First:
+    def __init__(self, x):
+        self._x = x # protected member
+        
+class Second (First):
+    def __init__(self, x):
+        First.__init__(self, x) #calling base class init
+        
+    def display(self):
+        print("X:", self._x) # x accessible in derived class
+        
+obj1 = Second(10)
+obj1.display()
+```
+* Output
+<pre>
+runfile('/home/blrk/python/derived/protected.py', wdir='/home/blrk/python/derived')
+X: 10
 </pre>
 ### Different forms of Inheritance
 * **Single inheritance:** When a child class inherits from only one parent class, it is called as single inheritance. 
