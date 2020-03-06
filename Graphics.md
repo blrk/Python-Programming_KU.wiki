@@ -126,4 +126,56 @@ turtle.done()
 </pre>
 * output
 * t5
+### Changing turtle pen color - draw in different colour
+* pencolor(color) method is used to change the pen color
+* color – color names or RGB values (0,0,0) to (255,255).
+* Example
+<pre>
+import turtle
 
+pen = turtle.Turtle()
+
+pen.pencolor('blue')
+pen.forward(100) # line 1
+pen.left(90) # change direction
+
+pen.pencolor('red')
+pen.forward(100) # line2
+pen.left(90) # change direction
+
+pen.pencolor('yellow')
+pen.forward(100) # line3
+pen.left(90) # change direction
+
+pen.pencolor('orange')
+pen.forward(100) # line4
+pen.left(90) # change direction
+
+turtle.done()
+</pre>
+* output
+* t6
+### To fill color
+* The following methods used to fill colors
+* fillcolor() – to set the filling color
+* begin_fill() – to start filling color
+* end_fill()  - to end filling color
+* example
+<pre>
+import turtle
+
+pen = turtle.Turtle()
+
+no_side = 4
+pen.fillcolor('blue')
+# RGB fill color (255,23,45)
+pen.begin_fill()
+for i in range(no_side):
+    pen.forward(100)
+    pen.left(90)
+pen.end_fill()
+pen.hideturtle() 
+turtle.done()
+</pre>
+* output
+* t7
