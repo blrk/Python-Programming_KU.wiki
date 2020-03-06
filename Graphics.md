@@ -95,4 +95,35 @@ pen.left(90) # change direction
 turtle.done()
 </pre>
 * output
-*t4
+* t4
+* Example-Drawing Square -using for loop
+<pre>
+import turtle
+
+pen = turtle.Turtle()
+no_side = 4
+for i in range(no_side):
+    pen.forward(100)
+    pen.left(90)    
+turtle.done()
+</pre>
+* output
+* t4
+### To hide the turtle arrow mark
+* To make the turtle arrow mark invisible 
+* hideturtle() method can be used
+* example
+<pre>
+import turtle
+
+pen = turtle.Turtle()
+no_side = 4
+for i in range(no_side):
+    pen.forward(100)
+    pen.left(90)
+pen.hideturtle() 
+turtle.done()
+</pre>
+* output
+* t5
+
