@@ -6,5 +6,5 @@
 * **Polymorphism :** Allowing several different classes to use the same general method names.
 * Syntax for creating inherited classes 
 <pre>
-class <new class name> (<existing class name>):
+class < new class name > (<existing class name>):
 </pre>
