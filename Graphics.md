@@ -25,7 +25,7 @@ pen = turtle.Turtle()
 turtle.done()
 </pre>
 * output
-* t1
+![](https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/t1.png)
 ### Manipulating a Turtle’s Screen
 * Changing background color of window screen
 <pre>
