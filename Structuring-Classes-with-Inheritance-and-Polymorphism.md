@@ -121,6 +121,8 @@ AttributeError: 'Person' object has no attribute '__id'
 * **Multi Level:** When a child class becomes a parent class for another child class.
 * **Hierarchical :** More than one derived classes are created from a single base.
 * **Hybrid:** This form combines more than one form of inheritance. Basically, it is a blend of more than one type of inheritance.
+* The following figure shows the different ways to inherit
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/img/Types-of-Inheritance-1.jpg" width="500" height="500">
 ### Example 1 - Single Inheritance 
 ```python
 class Person:     # base class  
