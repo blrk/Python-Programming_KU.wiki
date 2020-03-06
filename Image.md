@@ -42,7 +42,9 @@ im1 = Image.open("lena.jpeg")
 plt.imshow(im1)
 </pre>
 * Output
+
 <img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/leena2.png" height=300 width=300></img>
+
 ### Image Properties - how to access it
 <pre>
 from PIL import Image
