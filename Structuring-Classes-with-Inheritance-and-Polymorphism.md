@@ -89,7 +89,31 @@ runfile('/home/blrk/python/derived/protected.py', wdir='/home/blrk/python/derive
 X: 10
 </pre>
 ### private 
-* 
+* variable/method with double underscore to emulate the behaviour of protected and private access specifiers.
+```python
+class Person:         
+    def __init__(self, id, name):
+        self.__id = id     #private member
+        self.__name = name #private member
+    
+    def printPerson(self):
+        print("Id:",self.__id) #accessible inside the class
+        print("Name:",self.__name)
+        
+p = Person(101,"blrk")
+p.printPerson() # through public method of class access is possible
+print("ID:",p.__id) # not accessible outside the class
+```
+<pre>
+Id: 101
+Name: blrk
+Traceback (most recent call last):
+
+  File "<ipython-input-29-ea6c3c49c54a>", line 13, in <module>
+    print("ID:",p.__id) # not accessible outside the class
+
+AttributeError: 'Person' object has no attribute '__id'
+</pre>
 ### Different forms of Inheritance
 * **Single inheritance:** When a child class inherits from only one parent class, it is called as single inheritance. 
 * **Multiple inheritance:** When a child class inherits from multiple parent classes, it is called as multiple inheritance.
