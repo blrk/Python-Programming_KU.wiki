@@ -1,0 +1,29 @@
+### Graphics - python
+* Graphics is the discipline that underlies the representation and display of geometric shapes in two- and three-dimensional space.
+* To help you ease into the world of graphics, this section provides an introduction to a gentler set of graphics operations known as Turtle graphics.
+### Overview of Turtle Graphics
+* Imagine a turtle crawling on a piece of paper with a pen tied to its tail.
+* In the context of a computer, of course, the sheet of paper is a window on a display screen, and the turtle is an icon, such as an arrowhead.
+* At any given	moment in time, the turtle is located at a specific position in the window.
+* This position is specified with (x, y) coordinates. 
+* The coordinate system for Turtle graphics is the standard Cartesian system, with the origin (0, 0) at the center of a window.
+### attributes of a turtle
+* Heading : Specified in degrees, the heading or direction increases in value as the turtle turns to the left, or counterclockwise.
+* Color : Initially black, the color can be changed.
+* Width : This is the width of the line drawn when the turtle moves. The initial width is 1 pixel.
+* Down : This attribute, which can be either true or false, controls whether the turtle’s pen is up or down. When true (that is, when the pen is down), the turtle draws a line when it moves. When false (that is, when the pen is up), the turtle can move without drawing a line.
+### Turtle Operations
+* turtle is an object or instance of Turtle class. 
+* Because a turtle is an object, its operations are also defined as methods.
+* The Turtle class is defined in the turtle module turtle module needs to be imported in order use turtle graphics
+### Creating turtle object
+* example
+<pre>
+import turtle
+
+pen = turtle.Turtle()
+turtle.done()
+</pre>
+* output
+* t1
+### 
