@@ -31,7 +31,7 @@ im1 = Image.open("lena_gray.gif")
 im1.show()
 </pre>
 * output
-<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/leena1.png" height=300 width=300/>
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/leena1.png" height=300 width=300></img>
 ### plot an image using matplotlib.pyplot
 <pre>
 from PIL import Image
@@ -40,6 +40,7 @@ im1 = Image.open("lena.jpeg")
 plt.imshow(im1)
 </pre>
 * Output
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/leena2.png" height=300 width=300></img>
 *leena2
 ### Image Properties - how to access it
 <pre>
