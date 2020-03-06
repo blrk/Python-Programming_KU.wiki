@@ -18,12 +18,12 @@
 * The Turtle class is defined in the turtle module turtle module needs to be imported in order use turtle graphics
 ### Creating turtle object
 * example
-<pre>
+```python
 import turtle
 
 pen = turtle.Turtle()
 turtle.done()
-</pre>
+```
 * output
 
 <img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/t1.png" width="500" height="500">
