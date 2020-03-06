@@ -5,8 +5,25 @@
 * **Inheritance :** Allowing a class to automatically reuse and extend the code of similar but more general classes.
 * **Polymorphism :** Allowing several different classes to use the same general method names.
 * Syntax for creating inherited classes 
-<pre>
+```python
 class < new class name > ( < existing class name > ):
+```
+### Python - public, private and protected Access Modifiers
+```python
+class Person:       
+    def __init__(self, id, name):
+        self.id = id     #public member
+        self.name = name #public member
+        
+p = Person(101,"blrk") # called init method
+print(p.id)    # accessible outside the class
+print(p.name)  # accessible outside the class
+```
+* output
+<pre>
+runfile('/home/blrk/python/derived/visibility-mod.py', wdir='/home/blrk/python/derived')
+101
+blrk
 </pre>
 ### Different forms of Inheritance
 * **Single inheritance:** When a child class inherits from only one parent class, it is called as single inheritance. 
