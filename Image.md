@@ -32,7 +32,7 @@ im1.show()
 </pre>
 * output
 
-![](https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/leena1.png)
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/leena1.png" height=300 width=300></img>
 
 ### plot an image using matplotlib.pyplot
 <pre>
