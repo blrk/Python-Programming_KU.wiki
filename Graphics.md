@@ -40,3 +40,17 @@ turtle.done()
 ### Changing direction of turtle	
 * turtle.setheading(angle): Sets the orientation of the	turtle to angle.
 * common directions in	degrees: 0	(east),	90	(north),	180	(west),	270	(south).
+### Changing turtle pen drawing mode
+* turtle.up():	Sets	the	pen	state	to	be	up	(not	drawing).
+* turtle.down():	Sets	the	pen	state	to	be	down	(drawing).
+### Positioning turtle 
+* turtle.goto(x,y):	Moves	the	turtle	to	the	specified	coordinates,	drawing	a	straight	line	to the	destination	(x,y)	if	the	pen	is	down,	and	not	drawing	if	the	pen	is	up.	
+* turtle.setpos(x, y)
+* turtle.setposition(x, y)
+### Moving and Drawing
+* **Turn turtle left by angle units.**
+* turtle.left(angle)
+* turtle.lt(angle)
+* **Turn turtle right by angle units. **
+* turtle.right(angle)
+* turtle.rt(angle)
