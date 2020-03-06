@@ -142,3 +142,28 @@ plt.imshow(flip_im)
 </pre>
 * Output
 * Leena8
+### Crop an Image
+<pre>
+from PIL import Image
+import matplotlib.pyplot as plt
+
+im1 = Image.open("lena.jpeg")
+area = (90,90,150,150)
+crop_im = im1.crop(area)
+plt.imshow(crop_im)
+</pre>
+* Output
+* leena9
+### Blur the image
+* filter(GaussianBlur(radius=value)) – used to make blur effect, radius decides the intensity of blur
+<pre>
+from PIL import Image
+from PIL import ImageFilter
+import matplotlib.pyplot as plt
+
+im1 = Image.open("lena.jpeg")
+blur_im = im1.filter(ImageFilter.GaussianBlur(radius=4))
+plt.imshow(blur_im)
+</pre>
+* Output
+* leena10
