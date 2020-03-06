@@ -41,7 +41,6 @@ plt.imshow(im1)
 </pre>
 * Output
 <img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/leena2.png" height=300 width=300></img>
-*leena2
 ### Image Properties - how to access it
 <pre>
 from PIL import Image
