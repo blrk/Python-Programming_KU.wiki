@@ -179,3 +179,50 @@ turtle.done()
 </pre>
 * output
 * t7
+### Drawing a Circle
+* circle() method needs to be used
+* example
+<pre>
+import turtle 
+
+pen = turtle.Turtle()
+pen.fillcolor("#EBCDEF") #hex color code
+pen.begin_fill()
+pen.circle(100)
+pen.end_fill()
+turtle.done()
+</pre>
+* output
+* t8
+### Drawing Star
+* example
+<pre>
+import turtle
+
+st = turtle.Turtle()
+st.pencolor("orange")
+st.fillcolor("yellow")
+st.begin_fill()
+for i in range(5):
+    st.forward(200)
+    st.right(144)
+st.end_fill()
+st.hideturtle()
+turtle.done()
+</pre>
+* output
+* t9
+### Create some interesting design
+<pre>
+import turtle
+
+des = turtle.Turtle()
+des.pencolor("yellow")
+for i in range(200):
+    des.forward(200)
+    des.left(137)
+des.hideturtle()
+turtle.done()
+</pre>
+* output
+* t10
