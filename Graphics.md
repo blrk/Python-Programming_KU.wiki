@@ -51,6 +51,48 @@ turtle.done()
 * **Turn turtle left by angle units.**
 * turtle.left(angle)
 * turtle.lt(angle)
-* **Turn turtle right by angle units. **
+* **Turn turtle right by angle units.**
 * turtle.right(angle)
 * turtle.rt(angle)
+### Moving and Drawing
+* **To Move the turtle forward by the specified distance, in the direction the turtle is headed.**
+* turtle.forward(distance)
+* turtle.fd(distance)
+* **Move the turtle backward by distance, opposite to the direction the turtle is headed.**
+* turtle.backward(distance)
+* turtle.back(distance)
+* turtle.bk(distance)
+* example
+<pre>
+import turtle
+
+pen = turtle.Turtle()
+pen.forward(100)
+pen.right(90)
+pen.backward(100)
+turtle.done()
+</pre>
+* output
+* t3
+*Example-Drawing Square
+<pre>
+import turtle
+
+pen = turtle.Turtle()
+
+pen.forward(100) # line 1
+pen.left(90) # change direction
+
+pen.forward(100) # line2
+pen.left(90) # change direction
+
+pen.forward(100) # line3
+pen.left(90) # change direction
+
+pen.forward(100) # line4
+pen.left(90) # change direction
+
+turtle.done()
+</pre>
+* output
+*t4
