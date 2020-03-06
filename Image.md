@@ -71,7 +71,9 @@ im1 = Image.open("lena.jpeg")
 im1.save("duplicate_lena.jpeg")
 </pre>
 * Output
-* leena3
+
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/leena3.png" height=300 width=300></img>
+
 ### Changing the Image Size
 <pre>
 from PIL import Image
@@ -99,7 +101,9 @@ rotated_im = im1.rotate(-90)
 plt.imshow(rotated_im)
 </pre>
 * Output
-*leena4
+
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/leena4.png" height=300 width=300></img>
+
 ### Convert an Image to Black and White
 * convert(‘L’) function used to change the color image to black and white.
 <pre>
@@ -110,7 +114,9 @@ bw_im = im1.convert("L")
 plt.imshow(bw_im)
 </pre>
 * Output
-* leena5 
+
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/leena5.png" height=300 width=300></img>
+
 ### Converting an image to gray scale
 * convert(‘LA’) function is used to convert a color image to grayscale.
 <pre>
@@ -121,7 +127,9 @@ gray_im = im1.convert("LA")
 gray_im.save("gray-leena.png")
 </pre>
 * Output
-* Leena6
+
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/leena6.png" height=300 width=300></img>
+
 ### Flip an Image - FLIP_TOP_BOTTOM
 * transpose() – method is used to flip an image.
 <pre>
@@ -133,7 +141,9 @@ flip_im = im1.transpose(Image.FLIP_TOP_BOTTOM)
 plt.imshow(flip_im)
 </pre>
 * Output
-* leena7
+
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/leena7.png" height=300 width=300></img>
+
 ### Flip an Image - FLIP_LEFT_RIGHT
 * transpose() – method is used to flip an image.
 <pre>
@@ -145,7 +155,9 @@ flip_im = im1.transpose(Image.FLIP_LEFT_RIGHT)
 plt.imshow(flip_im)
 </pre>
 * Output
-* Leena8
+
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/leena8..png" height=300 width=300></img>
+
 ### Crop an Image
 <pre>
 from PIL import Image
@@ -157,7 +169,9 @@ crop_im = im1.crop(area)
 plt.imshow(crop_im)
 </pre>
 * Output
-* leena9
+
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/leena9.png" height=300 width=300></img>
+
 ### Blur the image
 * filter(GaussianBlur(radius=value)) – used to make blur effect, radius decides the intensity of blur
 <pre>
@@ -170,4 +184,6 @@ blur_im = im1.filter(ImageFilter.GaussianBlur(radius=4))
 plt.imshow(blur_im)
 </pre>
 * Output
-* leena10
+
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/leena10.png" height=300 width=300></img>
+
