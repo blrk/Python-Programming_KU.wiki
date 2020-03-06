@@ -42,7 +42,7 @@ p = Person(101,"blrk")
 print(p.id)    # not accessible outside the class
 print(p.name)  # not accessible outside the class
 ```
-*Output
+* Output
 <pre>
   File "/home/blrk/python/derived/visibility-mod.py", line 7, in <module>
     print(p.id)    # not accessible outside the class
@@ -89,7 +89,8 @@ runfile('/home/blrk/python/derived/protected.py', wdir='/home/blrk/python/derive
 X: 10
 </pre>
 ### private 
-* variable/method with double underscore to emulate the behaviour of protected and private access specifiers.
+* variable/method with double underscore to emulate the behavior of protected and private access specifiers.
+* not accessible from the derived class
 ```python
 class Person:         
     def __init__(self, id, name):
@@ -120,37 +121,32 @@ AttributeError: 'Person' object has no attribute '__id'
 * **Hierarchical inheritance:** More than one derived classes are created from a single base.
 * **Hybrid inheritance:** This form combines more than one form of inheritance. Basically, it is a blend of more than one type of inheritance.
 ### Example 1 - Single Inheritance 
-<pre>
-class Person:       
-    def __init__(self, id, name):
-        self.id = id
-        self.name = name
-        
-        self.__country = "India" # private member
-        
+```python
+class Person:     # base class  
+    def __init__(self, id, name): # init base class 
+        self.__id = id #private member
+        self.__name = name  
+  
     def printPerson(self):
-        print("ID:",self.id)
-        print("Name:",self.name)
-        print("Name:", self.__country)  
+        print("ID:",self.__id)
+        print("Name:",self.__name)        
 
-class Account (Person):
-    def __init__(self,id,name,accno):
-        Person.__init__(self,id,name)
-        self.accno = accno
+class Account (Person): # derived class
+    def __init__(self, id, name, accno): # init derived class or constructor
+        Person.__init__(self, id, name) # calling init of base class
+        self.__accno = accno
         
     def printAccount(self):
-        print("Acc No:", self.accno)
+        print("Acc No:", self.__accno)
             
 obj1 = Account(101,"blrk",1001)
 obj1.printPerson()
 obj1.printAccount()
-#print(obj1.country) # can't access data it is private
-</pre>
+```
 * output
 <pre>
 runfile('/home/blrk/python/derived/simple.py', wdir='/home/blrk/python/derived')
 ID: 101
 Name: blrk
-Country: India
 Acc No: 1001
 </pre>
