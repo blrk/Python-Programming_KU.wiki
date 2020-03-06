@@ -1,6 +1,6 @@
 ### Object Oriented Programming
 * Object-based programming involves the use of objects, classes, and methods to solve problems
-*** techniques**
+* ** techniques**
 * **Data encapsulation :** Restricting the manipulation of an object’s state by external users to a set of method calls.
 * **Inheritance :** Allowing a class to automatically reuse and extend the code of similar but more general classes.
 * **Polymorphism :** Allowing several different classes to use the same general method names.
@@ -13,3 +13,38 @@ class < new class name > ( < existing class name > ):
 * **Multiple inheritance:** When a child class inherits from multiple parent classes, it is called as multiple inheritance.
 * **Hierarchical inheritance:** More than one derived classes are created from a single base.
 * **Hybrid inheritance:** This form combines more than one form of inheritance. Basically, it is a blend of more than one type of inheritance.
+### Example 1 - Single Inheritance 
+<pre>
+class Person:       
+    def __init__(self, id, name):
+        self.id = id
+        self.name = name
+        
+        self.__country = "India" # private member
+        
+    def printPerson(self):
+        print("ID:",self.id)
+        print("Name:",self.name)
+        print("Name:", self.__country)  
+
+class Account (Person):
+    def __init__(self,id,name,accno):
+        Person.__init__(self,id,name)
+        self.accno = accno
+        
+    def printAccount(self):
+        print("Acc No:", self.accno)
+            
+obj1 = Account(101,"blrk",1001)
+obj1.printPerson()
+obj1.printAccount()
+#print(obj1.country) # can't access data it is private
+</pre>
+* output
+<pre>
+runfile('/home/blrk/python/derived/simple.py', wdir='/home/blrk/python/derived')
+ID: 101
+Name: blrk
+Country: India
+Acc No: 1001
+</pre>
