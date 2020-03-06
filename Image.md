@@ -96,5 +96,25 @@ plt.imshow(rotated_im)
 </pre>
 * Output
 *leena4
+### Convert an Image to Black and White
+* convert(‘L’) function used to change the color image to black and white.
+<pre>
+from PIL import Image
+import matplotlib.pyplot as plt
+im1 = Image.open("lena.jpeg")
+bw_im = im1.convert("L")
+plt.imshow(bw_im)
+</pre>
+* Output
+* leena5 
+### Converting an image to gray scale
+* convert(‘LA’) function is used to convert a color image to grayscale.
+<pre>
+from PIL import Image
 
-
+im1 = Image.open("lena.jpeg")
+gray_im = im1.convert("LA")
+gray_im.save("gray-leena.png")
+</pre>
+* Output
+* Leena6
