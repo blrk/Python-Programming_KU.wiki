@@ -154,3 +154,49 @@ ID: 101
 Name: blrk
 Acc No: 1001
 </pre>
+### Example 2 - Hierarchical inheritance 
+```python
+class Person:     # base class  
+    def __init__(self, id, name): # init base class 
+        self.__id = id #private member
+        self.__name = name  
+  
+    def printPerson(self):
+        print("ID:",self.__id)
+        print("Name:",self.__name)        
+
+class Account (Person): # derived class
+    def __init__(self, id, name, accno): # init derived class or constructor
+        Person.__init__(self, id, name) # calling init of base class
+        self.__accno = accno
+        
+    def printAccount(self):
+        print("Acc No:", self.__accno)
+        
+class LoanAccount (Person): # derived class
+    def __init__(self, id, name, accno): # init derived class or constructor
+        Person.__init__(self, id, name) # calling init of base class
+        self.__laccno = accno # private member of the Loan class
+        
+    def printLoanAccount(self):
+        print("Loan Acc No:", self.__laccno)
+            
+obj1 = Account(101,"blrk",1001)
+obj1.printPerson()
+obj1.printAccount()
+print("-------------------")
+obj2 = LoanAccount(102,"Kevin",2001)
+obj2.printPerson()
+obj2.printLoanAccount()
+```
+* output
+<pre>
+runfile('/home/blrk/python/derived/hierar.py', wdir='/home/blrk/python/derived')
+ID: 101
+Name: blrk
+Acc No: 1001
+-------------------
+ID: 102
+Name: Kevin
+Loan Acc No: 2001
+</pre>
