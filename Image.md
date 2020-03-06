@@ -118,3 +118,27 @@ gray_im.save("gray-leena.png")
 </pre>
 * Output
 * Leena6
+### Flip an Image - FLIP_TOP_BOTTOM
+* transpose() – method is used to flip an image.
+<pre>
+from PIL import Image
+import matplotlib.pyplot as plt
+
+im1 = Image.open("lena.jpeg")
+flip_im = im1.transpose(Image.FLIP_TOP_BOTTOM)
+plt.imshow(flip_im)
+</pre>
+* Output
+* leena7
+### Flip an Image - FLIP_LEFT_RIGHT
+* transpose() – method is used to flip an image.
+<pre>
+from PIL import Image
+import matplotlib.pyplot as plt
+
+im1 = Image.open("lena.jpeg")
+flip_im = im1.transpose(Image.FLIP_LEFT_RIGHT)
+plt.imshow(flip_im)
+</pre>
+* Output
+* Leena8
