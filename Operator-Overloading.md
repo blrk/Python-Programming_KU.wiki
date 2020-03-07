@@ -120,6 +120,7 @@ n2 is greater
 </tr>
 </tbody>
 </table>
+
 ### Comparison Operators
 <table>
 <tbody>
