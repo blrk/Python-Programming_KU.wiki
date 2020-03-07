@@ -87,8 +87,8 @@ n2 is greater
 <table>
 <tbody>
 <tr>
-<td>OPERATOR</td>
-<td>MAGIC METHOD</td>
+<td>**OPERATOR**</td>
+<td>**MAGIC METHOD**</td>
 </tr>
 <tr>
 <td>+</td>
