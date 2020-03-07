@@ -48,18 +48,18 @@ runfile('/home/blrk/python/poly/obj-poly.py', wdir='/home/blrk/python/poly')
 Draw a cricle
 Draw a rectangle
 </pre>
-### polymorphism in inheritance hierarchy - (overriding)
+### polymorphism in inheritance hierarchy - (overriding method) - hierarchical inheritance 
 ```python
 class Shape:
     def draw(self):
         print("draw a shape")
         
 class Circle (Shape):
-    def draw(self):
-        print("Draw a cricle")
+    def draw(self): # based class method overridden
+        print("Draw a circle")
         
 class Rectangle(Shape):
-    def draw(self):
+    def draw(self):# based class method overridden
         print("Draw a rectangle")
         
 obj = Rectangle()
@@ -75,6 +75,6 @@ obj.draw()
 <pre>
 runfile('/home/blrk/python/poly/inher-poly.py', wdir='/home/blrk/python/poly')
 Draw a rectangle
-Draw a cricle
+Draw a circle
 draw a shape
 </pre>
