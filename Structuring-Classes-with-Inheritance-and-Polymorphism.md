@@ -28,10 +28,12 @@ runfile('/home/blrk/python/derived/visibility-mod.py', wdir='/home/blrk/python/d
 101
 blrk
 </pre>
+
 ### Protected modifier
 * Protected members of a class are accessible from within the class and are also available to its sub-classes. 
 * No other environment is permitted access to it. 
 * This enables specific resources of the parent class to be inherited by the child class.
+
 ```python
 class Person:         
     def __init__(self, id, name):
@@ -42,10 +44,12 @@ p = Person(101,"blrk")
 print(p.__id)    # not accessible outside the class
 print(p.__name)  # not accessible outside the class
 ```
+
 * Output
 <pre>
   File "/home/blrk/python/derived/visibility-mod.py", line 7, in <module>
-    
+</pre>
+
 * Access Scope for protected (inside the class)
 ```python
 class Person:         
