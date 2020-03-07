@@ -3,7 +3,7 @@
 ### Module Variables, Parameters, and Temporary Variables
 * refer the following code, run it and see the output, comment the last line of code and run again and see the output. what is your understating?
 
-<pre>
+```python
 city = {1: 'Chennai', 2: 'Coimbatore', 3: ' Bangalore'}
   
 def fun1(x):
@@ -13,7 +13,7 @@ def fun1(x):
 
 fun1(10)
 print(y)
-</pre>
+```
 ### Module Variables, Parameters, and Temporary Variables
 * Module variables : city, fun1
 * Parameter : x
@@ -22,7 +22,7 @@ print(y)
 ### Scope
 * Python, a name’s scope is the area of program where the variable is accessible
 * Loo at the following example
-<pre>
+```python
 city = {1: 'Chennai', 2: 'Coimbatore', 3: ' Bangalore'}
 
 def fun1(x):
@@ -32,8 +32,10 @@ def fun1(x):
 
 fun1(10)
 print(y)
+```
 
-Output:
+* Output:
+<pre>
 (base) blrk@rk-lpc:~/python/fun> python name-var-fun.py 
 x: 10
 Dict val from fun1: Coimbatore
@@ -41,11 +43,10 @@ Traceback (most recent call last):
   File "name-var-fun.py", line 9, in <module>
     print(y)
 NameError: name 'y' is not defined
-
 </pre>
 * y is not accessible because it is not in the scope
 * Let us see one more example 
-<pre>
+```python
 x = 11
 
 def fun1():
@@ -53,8 +54,9 @@ def fun1():
     print("x:",x)
 
 fun1()
-
-Output:
+```
+* Output:
+<pre>
 (base) blrk@rk-lpc:~/python/fun> python scope.py 
 x: 21
 </pre>
@@ -73,7 +75,7 @@ results.
 * can be assigned to variables
 * passed as arguments to other functions
 * returned as the values of other functions
-<pre>
+```python
 >>> abs
 <built-in function abs>
 >>> sqrt
@@ -90,9 +92,9 @@ NameError: name 'sqrt' is not defined
 2.23606797749979
 >>> math.sqrt(abs(-5))
 2.23606797749979
-</pre>
+```
 * stored in data structures such as lists and dictionaries.
-<pre>
+```python
 >>> myfun = [abs, math.sqrt]
 >>> myfun
 [<built-in function abs>, <built-in function sqrt>]
@@ -114,11 +116,11 @@ IndexError: list index out of range
 5
 >>> fun1(math.sqrt,5)
 2.23606797749979
-</pre>
+```
 ### Mapping
 * applies a function to each value in a sequence and returns a new sequence of the results
 * example :- list, a tuple, or a string
-<pre>
+```python
 >>> tup1 = (1,2,3,4)
 >>> tup1
 (1, 2, 3, 4)
@@ -135,12 +137,12 @@ IndexError: list index out of range
 >>> str2 = list(map(int, str1))
 >>> str2
 [123, 456, 789]
-</pre>
+```
 ### Filtering
 * a function called a predicate is applied to each value in a list. 
 * If the predicate returns True , the value passes the test and is added to a filter object  
 * Otherwise, the value is dropped from consideration.
-<pre>
+```pyhton
 >>> list(range(10))
 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
 >>> list(range(1, 10))
@@ -149,10 +151,10 @@ IndexError: list index out of range
 ... 
 >>> list(filter(even, range(10)))
 [0, 2, 4, 6, 8]
-</pre>
+```
 ### Reducing
 * list of values and repeatedly apply a function to accumulate a single data value.
-<pre>
+```python
 >>> l1 = list(range(1,11))
 >>> l1
 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
@@ -165,13 +167,13 @@ NameError: name 'reduce' is not defined
 >>> from functools import reduce
 >>> reduce(add,l1)
 55
-</pre>
+```
 ### Anonymous Functions - Using lambda
 * A lambda is an anonymous function. 
 * It has no name of its own, but contains the names of its arguments as well as a single expression. 
 * When the lambda is applied to its arguments, its expression is evaluated, and its value is returned.
 * Syntax
-<pre>
+```pyhton
 lambda <argname-1,...,argname-n>:<expression>
 </pre>
 * example 1 - add 2 numbers 
@@ -179,32 +181,29 @@ lambda <argname-1,...,argname-n>:<expression>
 >>> s = lambda a: a + 5
 >>> print(s(2))
 7
-</pre>
+```
 * example 2 - add 2 numbers 
-<pre>
+```python
 >>> s = lambda a, b: a + b
 >>> print(s(2,3))
 5
-</pre>
+```
 * example 3 - return lambda function
-<pre>
+```pyhton
 >>> def doubleX(a):
 ...     return lambda x: x * a
 ... 
 >>> double = doubleX(5)
 >>> print(double(2))
 10
-</pre>
+```
 * example 4 - use reduce using lambda
-<pre>
+```pyhton
 >>> from functools import reduce
 >>> l1 = [1,2,3,4,5]
 [1, 2, 3, 4, 5]
 >>> reduce(lambda x, y: x + y, l1)
 15
-</pre>
-### Creating Jump Tables
-
-***
+```
 
 Ref : Kenneth A. Lambert, Martin Osborne, “Fundamentals of Python: First Programs, Cengage Learning”, second edition, 2018, ISBN 13:978-1337560092
