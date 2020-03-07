@@ -8,18 +8,22 @@
 * Each class instance can have attributes attached to it for maintaining its state. 
 * Class instances can also have methods (defined by its class) for modifying its state.
 * example 1
-<pre>
+```python
 class Number:
     x = 10
 
 obj1 = Number()
 print("value of x:", obj1.x)
-
+```
+* output
+<pre>
 (base) blrk@rk-lpc:~/python> python class1.py 
 value of x: 10
 </pre>
+
 * example 2 - using methods
-<pre>
+
+```python
 class Number:
     x = 10
 
@@ -28,7 +32,9 @@ class Number:
 
 obj1 = Number()
 obj1.printNumber()
-
+```
+* output
+<pre>
 (base) blrk@rk-lpc:~/python> python class2.py 
 Traceback (most recent call last):
   File "class2.py", line 8, in <module>
@@ -36,7 +42,7 @@ Traceback (most recent call last):
 TypeError: printNumber() takes 0 positional arguments but 1 was given
 </pre>
 * What change needed?
-<pre>
+```python
 class Number:
     x = 10
 
@@ -45,7 +51,9 @@ class Number:
 
 obj1 = Number()
 obj1.printNumber()
-
+```
+*output
+<pre>
 (base) blrk@rk-lpc:~/python> python class2.py 
 value of x: 10
 </pre>
@@ -61,7 +69,7 @@ value of x: 10
 * It is run as soon as an object of a class is instantiated. 
 * The method is useful to do any initialization you want to do with your object.
 * example 3 - using init / constructors
-<pre>
+```python
 class Number:
     
     def __init__(self, a):
@@ -72,14 +80,16 @@ class Number:
 
 obj1 = Number(10)
 obj1.printNumber()
-
+```
+* output
+<pre>
 (base) blrk@rk-lpc:~/python> python class3.py 
 value of x: 10
 </pre>
 ### _ _ str()_ _ method
 * The __str__ method is useful for a string representation of the object, either when someone codes in str(your_object), or even when someone might do print(your_object). 
 * The __str__ method is one that should be the most human-readable possible, yet also descriptive of that exact object.
-<pre>
+```python
 class Person:
   
     def __init__(self, name,age):
@@ -95,7 +105,9 @@ class Person:
 obj1 = Person("blrk", 12)
 obj1.printPerson()
 print(obj1.__str__())
-
+```
+* output
+<pre>
 (base) blrk@rk-lpc:~/python> python class4.py 
 name : blrk 
  age: 12
