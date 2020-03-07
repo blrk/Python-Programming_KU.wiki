@@ -92,31 +92,31 @@ n2 is greater
 </tr>
 <tr>
 <td>+</td>
-<td></td>
+<td>__add__(self, other)</td>
 </tr>
 <tr>
 <td>-</td>
-<td>&nbsp;</td>
+<td>__sub__(self, other)</td>
 </tr>
 <tr>
 <td>*</td>
-<td>&nbsp;</td>
+<td>__mul__(self, other)</td>
 </tr>
 <tr>
 <td>/</td>
-<td>&nbsp;</td>
+<td>__truediv__(self, other)</td>
 </tr>
 <tr>
 <td>//</td>
-<td>&nbsp;</td>
+<td>__floordiv__(self, other)</td>
 </tr>
 <tr>
 <td>%</td>
-<td>&nbsp;</td>
+<td>__mod__(self, other)</td>
 </tr>
 <tr>
 <td>**</td>
-<td>&nbsp;</td>
+<td>__pow__(self, other)</td>
 </tr>
 </tbody>
 </table>
