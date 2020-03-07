@@ -120,3 +120,36 @@ n2 is greater
 </tr>
 </tbody>
 </table>
+### Comparison Operators
+<table>
+<tbody>
+<tr>
+<td><b>OPERATOR</b></td>
+<td><b>MAGIC METHOD</b></td>
+</tr>
+<tr>
+<td><</td>
+<td>__lt__(self, other)</td>
+</tr>
+<tr>
+<td>></td>
+<td>__gt__(self, other)</td>
+</tr>
+<tr>
+<td><=</td>
+<td>__le__(self, other)</td>
+</tr>
+<tr>
+<td>>=</td>
+<td>__ge__(self, other)</td>
+</tr>
+<tr>
+<td>==</td>
+<td>__eq__(self, other)</td>
+</tr>
+<tr>
+<td>!=</td>
+<td>__ne__(self, other)</td>
+</tr>
+</tbody>
+</table>
