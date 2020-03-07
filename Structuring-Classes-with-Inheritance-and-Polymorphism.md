@@ -39,15 +39,13 @@ class Person:
         self._name = name #protected member
         
 p = Person(101,"blrk")
-print(p.id)    # not accessible outside the class
-print(p.name)  # not accessible outside the class
+print(p.__id)    # not accessible outside the class
+print(p.__name)  # not accessible outside the class
 ```
 * Output
 <pre>
   File "/home/blrk/python/derived/visibility-mod.py", line 7, in <module>
-    print(p.id)    # not accessible outside the class
-AttributeError: 'Person' object has no attribute 'id'
-</pre>
+    
 * Access Scope for protected (inside the class)
 ```python
 class Person:         
