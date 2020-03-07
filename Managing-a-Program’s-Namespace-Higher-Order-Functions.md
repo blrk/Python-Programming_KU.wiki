@@ -190,7 +190,7 @@ lambda <argname-1,...,argname-n>:<expression>
 5
 ```
 * example 3 - return lambda function
-```pyhton
+```python
 >>> def doubleX(a):
 ...     return lambda x: x * a
 ... 
@@ -199,7 +199,7 @@ lambda <argname-1,...,argname-n>:<expression>
 10
 ```
 * example 4 - use reduce using lambda
-```pyhton
+```python
 >>> from functools import reduce
 >>> l1 = [1,2,3,4,5]
 [1, 2, 3, 4, 5]
