@@ -59,4 +59,27 @@ runfile('/home/blrk/python/operator/plus-oper.py', wdir='/home/blrk/python/opera
 5 + 3 i
 15 + 5 i
 </pre>
+### Overloading comparison operators in Python
+```python
+class Number:
+    def __init__(self, x):
+        self.x = x # self.x is member of the class and x is passed value to init      
+        
+    def __gt__(self, t):
+        if self.x > t.x:
+            return True
+        else:
+            return False
+n1 = Number(10)
+n2 = Number(20)
 
+if (n1 > n2):
+    print("n1 is greater")
+else:
+    print("n2 is greater")
+```
+* output
+<pre>
+runfile('/home/blrk/python/operator/gt-oper.py', wdir='/home/blrk/python/operator')
+n2 is greater
+</pre>        
