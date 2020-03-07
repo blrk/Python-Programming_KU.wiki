@@ -55,11 +55,11 @@ class Shape:
         print("draw a shape")
         
 class Circle (Shape):
-    def draw(self): # based class method overridden
+    def draw(self): # base class method overridden
         print("Draw a circle")
         
 class Rectangle(Shape):
-    def draw(self):# based class method overridden
+    def draw(self): # base class method overridden
         print("Draw a rectangle")
         
 obj = Rectangle()
