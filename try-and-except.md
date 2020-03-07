@@ -32,6 +32,18 @@ ZeroDivisionError: division by zero
 ```python
 try:
     # python statements 
- except:
+except:
     # python statements 
+```
+### Example - division by zero (single exception)
+```python
+def div(x, y):
+    try:
+        res = x / y
+        print("Result :",res)
+    except ZeroDivisionError:
+        print("Error!! you are trying to divide a number by zero!")
+  
+div(10,2)          
+div(7,0)
 ```
