@@ -142,7 +142,8 @@ IndexError: list index out of range
 * a function called a predicate is applied to each value in a list. 
 * If the predicate returns True , the value passes the test and is added to a filter object  
 * Otherwise, the value is dropped from consideration.
-```pyhton
+
+```python
 >>> list(range(10))
 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
 >>> list(range(1, 10))
