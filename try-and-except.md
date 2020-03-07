@@ -52,3 +52,27 @@ runfile('/home/blrk/python/try-catch/try1.py', wdir='/home/blrk/python/try-catch
 Result : 5.0
 Error!! you are trying to divide a number by zero!
 </pre>
+### Multi Exceptions
+```python
+def myFunction(x, y):
+    try:
+        print(x/y)
+        print("this will not run")
+        print("10" / 2)
+    except TypeError:
+        print("incompactible types")
+    except ZeroDivisionError:
+        print("yeah! you are trying to divide a number by zero")
+        
+myFunction(8,0)
+print("----------------")
+myFunction(8,2)            
+```
+<pre>
+runfile('/home/blrk/python/try-catch/multi-try.py', wdir='/home/blrk/python/try-catch')
+yeah! you are trying to divide a number by zero
+----------------
+4.0
+this will not run
+incompactible types
+</pre>
