@@ -23,3 +23,58 @@ runfile('/home/blrk/python/poly/fun-poly.py', wdir='/home/blrk/python/poly')
 30
 hello World
 </pre>
+### Ploymorphism using classs, objects and functions
+```python
+class Circle:
+    def draw(self):
+        print("Draw a cricle")
+        
+class Rectangle:
+    def draw(self):
+        print("Draw a rectangle")
+        
+def select(obj):
+    obj.draw()
+    
+c = Circle()
+r = Rectangle()
+
+select(c)
+select(r)
+```
+* output
+<pre>
+runfile('/home/blrk/python/poly/obj-poly.py', wdir='/home/blrk/python/poly')
+Draw a cricle
+Draw a rectangle
+</pre>
+### polymorphism in inheritance hierarchy - (overriding)
+```python
+class Shape:
+    def draw(self):
+        print("draw a shape")
+        
+class Circle (Shape):
+    def draw(self):
+        print("Draw a cricle")
+        
+class Rectangle(Shape):
+    def draw(self):
+        print("Draw a rectangle")
+        
+obj = Rectangle()
+obj.draw()
+
+obj = Circle()
+obj.draw()
+
+obj = Shape()
+obj.draw()
+```
+* output
+<pre>
+runfile('/home/blrk/python/poly/inher-poly.py', wdir='/home/blrk/python/poly')
+Draw a rectangle
+Draw a cricle
+draw a shape
+</pre>
