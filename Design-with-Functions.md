@@ -37,7 +37,7 @@
 * Python virtual machine eventually runs out of memory resources to manage the process, so it halts execution with
 an error message
 * copy and run the following code
-<pre>
+```python
 def runForever(x):
     if x > 0:
         runForever(x)
@@ -45,8 +45,9 @@ def runForever(x):
         runForever(x-1)
 
 runForever(2)
-
-Output:
+```
+* Output:
+<pre>
 (base) blrk@rk-lpc:~/python/fun> python runForever.py 
 Traceback (most recent call last):
   File "runForever.py", line 7, in <module>
