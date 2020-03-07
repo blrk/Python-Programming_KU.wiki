@@ -11,3 +11,27 @@ Traceback (most recent call last):
 
 NameError: name 'prrint' is not defined
 ```
+* Exception : Errors that are detected during execution of code. 
+* Look at the following example - division by zero
+```python
+10/0
+Traceback (most recent call last):
+
+  File "<ipython-input-29-e574edb36883>", line 1, in <module>
+    10/0
+
+ZeroDivisionError: division by zero
+```
+### Types of Exception 
+* IOError : if file can’t be opened
+* KeyboardInterrupt : when an unrequired key is pressed by the user
+* ValueError : when built-in function receives a wrong argument
+* EOFError : if End-Of-File is hit without reading any data
+* ImportError : if it is unable to find the module
+### try except - syntax
+```python
+try:
+    # python statements 
+ except:
+    # python statements 
+```
