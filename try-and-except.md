@@ -47,3 +47,8 @@ def div(x, y):
 div(10,2)          
 div(7,0)
 ```
+<pre>
+runfile('/home/blrk/python/try-catch/try1.py', wdir='/home/blrk/python/try-catch')
+Result : 5.0
+Error!! you are trying to divide a number by zero!
+</pre>
