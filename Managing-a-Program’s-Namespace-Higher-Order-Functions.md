@@ -106,9 +106,9 @@ NameError: name 'sqrt' is not defined
 Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
 IndexError: list index out of range
-</pre>
+```
 * Passing a function as an argument AND return function 
-<pre>
+```python
 >>> def fun1(farg, darg):
 ...     return farg(darg)
 ... 
@@ -175,9 +175,9 @@ NameError: name 'reduce' is not defined
 * Syntax
 ```pyhton
 lambda <argname-1,...,argname-n>:<expression>
-</pre>
+```
 * example 1 - add 2 numbers 
-<pre>
+```python
 >>> s = lambda a: a + 5
 >>> print(s(2))
 7
