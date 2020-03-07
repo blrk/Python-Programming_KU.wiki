@@ -21,3 +21,42 @@ KarunyaWelcomes
 12
 Yeah Yeah Yeah Yeah
 </pre>
+### Why overloading is needed?
+* Let us consider that we have two objects which are a physical representation of a class (complex number) and we have to add two objects with binary ‘+’ operator it throws an error, because compiler don’t know how to add two objects. 
+* Hence, we define a method for an operator and that process is called operator overloading. 
+* We can overload all existing operators but we can’t create a new operator. 
+### Operator overloading in python
+* Python provides some special function or magic function that is automatically invoked when it is associated with that particular operator. 
+* For example, when we use + operator, the magic method __add__ is automatically invoked in which the operation for + operator is defined.
+### Overloading binary + operator in Python 
+```python
+class Complex:
+    def __init__(self, x, y):
+        self.real = x
+        self.imag = y
+    
+    def ShowComplex(self):
+        print(self.real, "+", self.imag,"i")
+        
+    def __add__(self, t):
+        r = Complex(0,0) # temporary object
+        r.real = self.real + t.real
+        r.imag = self.imag + t.imag
+        return r
+        
+c1 = Complex(10,2) 
+c2 = Complex(5,3)
+c3 = Complex(0,0) # create an object with no values to store the result
+c3 = c1 + c2 # call the magic method __add__
+c1.ShowComplex()
+c2.ShowComplex()
+c3.ShowComplex()
+```
+* output
+<pre>
+runfile('/home/blrk/python/operator/plus-oper.py', wdir='/home/blrk/python/operator')
+10 + 2 i
+5 + 3 i
+15 + 5 i
+</pre>
+
