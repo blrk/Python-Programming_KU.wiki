@@ -192,3 +192,30 @@ n2 is greater
 </tr>
 </tbody>
 </table>
+
+### Unary Operators
+<table>
+<tbody>
+
+<tr>
+<td><b>OPERATOR</b></td>
+<td><b>MAGIC METHOD</b></td>
+</tr>
+
+<tr>
+<td>-</td>
+<td>__neg__(self, other)</td>
+</tr>
+
+<tr>
+<td>+</td>
+<td>__pos__(self, other)</td>
+</tr>
+
+<tr>
+<td>~</td>
+<td>__invert__(self, other)</td>
+</tr>
+
+</tbody>
+</table>
