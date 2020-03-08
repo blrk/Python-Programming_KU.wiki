@@ -47,7 +47,9 @@ print(p.__name)  # not accessible outside the class
 
 * Output
 <pre>
-  File "/home/blrk/python/derived/visibility-mod.py", line 7, in <module>
+runfile('/home/blrk/python/derived/visibility-mod.py', wdir='/home/blrk/python/derived')
+101
+blrk
 </pre>
 
 * Access Scope for protected (inside the class)
