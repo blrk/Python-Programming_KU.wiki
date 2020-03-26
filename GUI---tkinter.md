@@ -24,3 +24,4 @@
   * GUI widgets such as Entry, Label, Message Box, etc
 * Controller:
   * Logic which coordinates between View and Model
+  * need to know more about MVC [Click here](https://hackernoon.com/beginners-guide-to-ruby-on-rails-mvc-model-view-controller-pattern-4z19196a)
