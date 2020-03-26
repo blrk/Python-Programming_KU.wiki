@@ -47,5 +47,6 @@ win.mainloop()
 ```
 * output
 <img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/g1.png" width="300" height="300">
+
 ### Want to create controls in your window?
 * Refer this [Link](https://github.com/blrk/18CS2068-Python-Programming-Batch4/wiki/GUI---tkinter--widgets)
