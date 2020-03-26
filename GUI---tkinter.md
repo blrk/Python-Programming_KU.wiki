@@ -45,3 +45,5 @@ win.title("my first window")
 win.geometry("300x300")
 win.mainloop()
 ```
+* output
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/g1.png" width="500" height="500">
