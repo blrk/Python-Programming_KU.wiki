@@ -29,3 +29,7 @@
 * GUI based application can be created by using tkinter module.
 * tkinter.Tk() or Tk() enables you to create window
 * In order to use most of the functions of tkinter, you will have to import with *
+* Example
+```python
+from tkinter import *
+```
