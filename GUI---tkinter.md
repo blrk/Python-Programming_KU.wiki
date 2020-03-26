@@ -8,5 +8,5 @@
 ### Terminal-Based Programs
 * The terminal-based program displays a menu of command options.
 * Drawbacks 
-** The user must wait for the command menu to be displayed again.
-** Not User friendly
+  * The user must wait for the command menu to be displayed again.
+  * Not User friendly
