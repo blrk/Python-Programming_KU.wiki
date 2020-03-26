@@ -25,11 +25,23 @@
 * Controller:
   * Logic which coordinates between View and Model
   * need to know more about MVC [Click here](https://hackernoon.com/beginners-guide-to-ruby-on-rails-mvc-model-view-controller-pattern-4z19196a)
-### Creating My First GUI Based Program
+### Creating GUI Based Program
 * GUI based application can be created by using tkinter module.
 * tkinter.Tk() or Tk() enables you to create window
 * In order to use most of the functions of tkinter, you will have to import with *
 * Example
 ```python
 from tkinter import *
+```
+### Creating my first Window
+* title() method used to specify Title Message for the window.
+* geometry() method helps to adjust the size(width,height) of the window.
+* mainloop() method display the window until you close it.
+```python
+from tkinter import *
+
+win = Tk()
+win.title("my first window")
+win.geometry("300x300")
+win.mainloop()
 ```
