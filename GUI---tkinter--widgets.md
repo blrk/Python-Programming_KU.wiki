@@ -32,3 +32,23 @@ win.mainloop()
 ```
 * output
 <img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/g3.png" width="300" height="300">
+
+### Displaying Images
+* ImageTk.PhotoImage() method can be used to display photo in a tkinter window.
+```python
+from tkinter import *
+from PIL import Image, ImageTk
+
+win = Tk()
+win.title("blrk window")
+win.geometry('300x300')
+
+img = ImageTk.PhotoImage(Image.open("car.png"))
+
+l1 = Label(image=img)
+l1.pack()
+
+win.mainloop()
+```
+* output
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/g4.png" width="300" height="300">
