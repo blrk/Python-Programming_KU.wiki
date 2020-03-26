@@ -10,3 +10,7 @@
 * Drawbacks 
   * The user must wait for the command menu to be displayed again.
   * Not User friendly
+### GUI-Based Programs
+* The GUI-based program displays a window that contains various interactive graphical components, also called as widgets.
+* Advantages
+  * More user friendly
