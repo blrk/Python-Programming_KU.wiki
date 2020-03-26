@@ -14,3 +14,13 @@
 * The GUI-based program displays a window that contains various interactive graphical components, also called as widgets.
 * Advantages
   * More user friendly
+### Event-Driven Programming
+* GUI-based program opens a window and waits for the user to manipulate window widgets with the mouse.
+* This type of software system is event-driven, and the type of programming used to create it is called event-driven programming.
+### Model-View-Controller(MVC) pattern
+* Model:
+  * Data – typically a database data
+* View:
+  * GUI widgets such as Entry, Label, Message Box, etc
+* Controller:
+  * Logic which coordinates between View and Model
