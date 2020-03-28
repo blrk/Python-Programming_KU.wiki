@@ -47,3 +47,44 @@ win.mainloop()
 ```
 * output
 
+### Example - Layout Pack using fill
+```python
+from tkinter import *
+
+win = Tk()
+win.title("Testing pack() layout manager")
+win.geometry('300x300')
+
+l1 = Label(win, text="Text1", fg='white', bg='blue', font=('Arial',14))
+l1.pack()
+
+l2 = Label(win, text="Text2", fg='white', bg='red', font=('Arial',14))
+l2.pack(fill=X)
+
+l3 = Label(win, text="Text3", fg='white', bg='green', font=('Arial',14))
+l3.pack(fill=Y, side=LEFT)
+
+l4 = Label(win, text="Text4", fg='white', bg='orange', font=('Arial',14))
+l4.pack(fill=Y, side=RIGHT)
+
+win.mainloop()
+```
+* output
+
+### Example - Layout Pack using fill
+```python
+from tkinter import *
+
+win = Tk()
+win.title("Testing pack() layout manager")
+win.geometry('300x300')
+
+l1 = Label(win, text="Text1", fg='white', bg='blue', font=('Arial',14))
+l1.pack(padx=10, pady=20)
+
+l2 = Label(win, text="Text2", fg='white', bg='orange', font=('Arial',14))
+l2.pack(ipadx=10, ipady=10)
+
+win.mainloop()
+```
+* output
