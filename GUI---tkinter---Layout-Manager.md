@@ -21,3 +21,9 @@
   * Number of pixels
 * ipadx,ipady – internal horizontal space and internal vertical space between the label and the border of the widget. 
   * Number of pixels
+```diff
+- text in red
++ text in green
+! text in orange
+# text in gray
+```
