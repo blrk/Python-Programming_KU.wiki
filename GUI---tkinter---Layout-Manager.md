@@ -12,7 +12,8 @@
 ### pack Layout manager attributes
 * This pack() has few options to use
 * side - used to position the widget
-  * ```diff - LEFT, RIGHT, TOP, BOTTOM```
+  * ```diff 
+    - LEFT, RIGHT, TOP, BOTTOM```
 * fill - fill option makes the widget  to fill the space a vertically(Y) or horizontally(X).
   * X, Y, BOTH
 * padx, pady – horizontal space and vertical space between the widgets
