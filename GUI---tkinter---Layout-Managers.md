@@ -46,6 +46,7 @@ l4.pack(side=BOTTOM)
 win.mainloop()
 ```
 * output
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/g5.png" width="300" height="300">
 
 ### Example - Layout Pack using fill
 ```python
