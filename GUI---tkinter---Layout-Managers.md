@@ -23,3 +23,27 @@
   * Number of pixels
 * **ipadx, ipady** – internal horizontal space and internal vertical space between the label and the border of the widget. 
   * Number of pixels
+### Example - Layout Pack using side 
+```python
+from tkinter import *
+
+win = Tk()
+win.title("Testing pack() layout manager")
+win.geometry('300x300')
+
+l1 = Label(win, text="Text1", fg='white', bg='blue', font=('Arial',14))
+l1.pack(side=LEFT)
+
+l2 = Label(win, text="Text2", fg='white', bg='blue', font=('Arial',14))
+l2.pack(side=RIGHT)
+
+l3 = Label(win, text="Text3", fg='white', bg='blue', font=('Arial',14))
+l3.pack(side=TOP)
+
+l4 = Label(win, text="Text4", fg='white', bg='blue', font=('Arial',14))
+l4.pack(side=BOTTOM)
+
+win.mainloop()
+```
+* output
+
