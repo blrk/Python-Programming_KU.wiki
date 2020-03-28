@@ -71,6 +71,7 @@ l4.pack(fill=Y, side=RIGHT)
 win.mainloop()
 ```
 * output
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/g6.png" width="300" height="300">
 
 ### Example - Layout Pack using (padx|pady) and (ipadx|ipady)
 ```python
@@ -89,3 +90,4 @@ l2.pack(ipadx=10, ipady=10)
 win.mainloop()
 ```
 * output
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/g7.png" width="300" height="300">
