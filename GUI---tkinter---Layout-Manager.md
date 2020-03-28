@@ -8,7 +8,7 @@
 * pack is one of the oldest and most used layout manager in Python’s TKInter package. 
 * It is very easy to style and place the widgets in an app using this pack() manager.
 * pack automatically places the widget in window based upon the space available in the window.
-* The pack() geometry manager organizes widgets in blocks before placing them in the parent widget. 
+* The **pack()** geometry manager organizes widgets in blocks before placing them in the parent widget. 
 ### pack Layout manager attributes
 * This pack() has few options to use
 * side - used to position the widget
@@ -19,7 +19,7 @@
   * ```diff
     - X, Y, BOTH
     ```
-* padx, pady – horizontal space and vertical space between the widgets
+* **padx, pady** – horizontal space and vertical space between the widgets
   * Number of pixels
-* ipadx,ipady – internal horizontal space and internal vertical space between the label and the border of the widget. 
+* **ipadx, ipady** – internal horizontal space and internal vertical space between the label and the border of the widget. 
   * Number of pixels
