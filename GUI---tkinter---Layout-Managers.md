@@ -71,7 +71,7 @@ win.mainloop()
 ```
 * output
 
-### Example - Layout Pack using fill
+### Example - Layout Pack using (padx|pady) and (ipadx|ipady)
 ```python
 from tkinter import *
 
