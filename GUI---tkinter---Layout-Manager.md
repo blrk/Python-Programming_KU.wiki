@@ -13,7 +13,7 @@
 * This pack() has few options to use
 * side - used to position the widget
   * ```diff 
-    LEFT, RIGHT, TOP, BOTTOM
+    - LEFT, RIGHT, TOP, BOTTOM
     ```
 * fill - fill option makes the widget  to fill the space a vertically(Y) or horizontally(X).
   * X, Y, BOTH
@@ -21,9 +21,3 @@
   * Number of pixels
 * ipadx,ipady – internal horizontal space and internal vertical space between the label and the border of the widget. 
   * Number of pixels
-```diff
-- text in red
-+ text in green
-! text in orange
-# text in gray
-```
