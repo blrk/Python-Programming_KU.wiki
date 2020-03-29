@@ -38,7 +38,7 @@ t1.grid(row=0,column=1, padx=5, pady=5)
 win.mainloop()
 ```
 ### Discussion
-* **age **is variable defined as int using **IntVar()**
+* **age** is variable defined as int using **IntVar()**
 * **textvaraible** is an option, which assigns the user entered value to age
 ### Type of data and Type of data container
 * float - DoubleVar()
