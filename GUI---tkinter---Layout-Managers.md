@@ -122,3 +122,14 @@ win.mainloop()
 ```
 * output
 <img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/g8.png" width="300" height="300">
+
+### Grid Attributes
+* Column :arrow_right: The column to put widget in. The default column is 0.
+* Columnspan :arrow_right: How many columns widget takes up. The default is 1.
+* Ipadx :arrow_right: How many pixels to pad widget horizontally inside the widget's borders.
+* Ipady :arrow_right: How many pixels to pad widget vertically inside the widget's borders.
+* Padx :arrow_right: How many pixels to pad widget horizontally outside the widget's borders.
+* Pady :arrow_right: How many pixels to pad widget vertically outside the widget's borders.
+* Row :arrow_right: The row to put widget in. The default row is 0, which is the topmost column.
+* Rowspan :arrow_right: How many rows the widget takes up. The default is 1.
+* Sticky :arrow_right: Specifies how to distribute extra space in the widget cell. When the widget is smaller than the cell, sticky is used to specify which sides and corners of the cell the widget sticks to. The direction is defined by compass directions: N, E, S, W, NE, NW, SE, and SW and zero. Multiple directions can be concatenated for example, NESW make the widget take up the full area of the cell.
