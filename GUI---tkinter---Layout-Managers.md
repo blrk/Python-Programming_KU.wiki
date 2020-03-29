@@ -100,3 +100,5 @@ win.mainloop()
   * padx, pady :arrow_right: horizontal and vertical space
   * columnspan :arrow_right: to merge two or more columns
   * rowspan :arrow_right: to merge two or more rows
+### Grid Layout
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/grid.png" width="400" height="300">
