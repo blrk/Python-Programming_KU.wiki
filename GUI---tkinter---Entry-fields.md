@@ -17,6 +17,7 @@ win.mainloop()
 ```
 * output
 <img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/g10.png" width="300" height="300">
+
 ### Extracting value from Entry box
 * textvariable option in Entry() method helps to store the value entered by the user.
 ```python
