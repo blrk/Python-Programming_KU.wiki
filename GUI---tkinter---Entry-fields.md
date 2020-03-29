@@ -40,7 +40,7 @@ win.mainloop()
 ### Discussion
 * **age **is variable defined as int using **IntVar()**
 * **textvaraible** is an option, which assigns the user entered value to age
-**Type of data and Type of data container**
+### Type of data and Type of data container
 * float - DoubleVar()
 * int - IntVar()
 * string - StrVar()
