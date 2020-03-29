@@ -107,6 +107,7 @@ win.mainloop()
 ```python
 from tkinter import *
 
+
 win = Tk()
 win.title("Demo layout - Grid")
 win.geometry('300x300')
@@ -133,3 +134,28 @@ win.mainloop()
 * Row :arrow_right: The row to put widget in. The default row is 0, which is the topmost column.
 * Rowspan :arrow_right: How many rows the widget takes up. The default is 1.
 * Sticky :arrow_right: Specifies how to distribute extra space in the widget cell. When the widget is smaller than the cell, sticky is used to specify which sides and corners of the cell the widget sticks to. The direction is defined by compass directions: N, E, S, W, NE, NW, SE, and SW and zero. Multiple directions can be concatenated for example, NESW make the widget take up the full area of the cell.
+
+### Example - grid()
+```python
+from tkinter import *
+
+win = Tk()
+win.title("Demo layout - Grid")
+win.geometry('300x300')
+
+l1 = Label(win, text="Label1", fg='white', bg='blue', font=('Arial',14))
+l1.grid(row=0,column=0, padx=3, pady=3)
+
+l2 = Label(win, text="Label2", fg='white', bg='orange', font=('Arial',14))
+l2.grid(row=0,column=1, padx=3, pady=3)
+
+l3 = Label(win, text="Label3", fg='white', bg='blue', font=('Arial',14))
+l3.grid(row=0,column=2, padx=3, pady=3)
+
+l4 = Label(win, text="Label4", fg='white', bg='blue', font=('Arial',14))
+l4.grid(row=1, columnspan=3, padx=3, pady=3, sticky='NESW')
+
+win.mainloop()
+```
+* output
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/g9.png" width="300" height="300">
