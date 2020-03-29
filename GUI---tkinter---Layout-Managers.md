@@ -91,3 +91,12 @@ win.mainloop()
 ```
 * output
 <img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/g7.png" width="300" height="300">
+
+### grid() layout
+* grid() method is a most popular tkinter geometry layout manager.
+* It is used to place the widget in a window and organizes the widget’s positions based on row and column pattern
+* options
+  * row, column :arrow_right: row index and column index
+  * padx, pady    -> horizontal and vertical space
+  * columnspan   -> to merge two or more columns
+  * rowspan         -> to merge two or more rows
