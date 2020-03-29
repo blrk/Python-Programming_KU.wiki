@@ -101,4 +101,24 @@ win.mainloop()
   * columnspan :arrow_right: to merge two or more columns
   * rowspan :arrow_right: to merge two or more rows
 ### Grid Layout
-<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/grid.png" width="400" height="300">
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/grid.png" width="500" height="300">
+
+### Basic Grid Example
+```python
+from tkinter import *
+
+win = Tk()
+win.title("Demo layout - Grid")
+win.geometry('300x300')
+
+l1 = Label(win, text="Label1", fg='white', bg='blue', font=('Arial',14))
+l1.grid(row=0,column=0)
+l2 = Label(win, text="Label2", fg='white', bg='orange', font=('Arial',14))
+l2.grid(row=1,column=1)
+l3 = Label(win, text="Label3", fg='white', bg='blue', font=('Arial',14))
+l3.grid(row=2,column=2)
+
+win.mainloop()
+```
+* output
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/g8.png" width="300" height="300">
