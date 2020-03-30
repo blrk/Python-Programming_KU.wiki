@@ -2,11 +2,14 @@
 * Thread is a piece of code in execution :arrow_right: (process) 
 * For example a web browser may use different processes to handle different operations such as load an image and load format and print the text
 * Thread is an object in python. 
-* It can keep data, run lie methods, store the data.
+* It can keep data, run like methods, store the data.
 * A run method has to run before beginning the execution of any thread
 * During the lifetime of a thread it crosses various status.
 ### Life  cycle of a thread
 * The following figure illustrates the life time of a thread
+
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/Thread-life-cyc.png" width="500" height="500">
+
 * CPU execute the process based on time slice manner. 
 * the ready to run threads are available in the **ready queue**
 * After the thread is created, a thread remains inactive until someone runs its start method. 
