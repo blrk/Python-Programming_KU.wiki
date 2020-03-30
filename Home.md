@@ -21,4 +21,6 @@
 * Hackerearth <a href="https://www.hackerearth.com/login/?next=/practice-onboarding/welcome-to-online-programming-1/"> Log in needed</a>
 *  Hackerearth <a href="https://www.jdoodle.com/python3-programming-online/"> Online Python 3 IDE</a>
 
-:mortar_board: :mortar_board: :mortar_board:
+***
+
+<p align="center"> :mortar_board: :mortar_board: :mortar_board: </p>
