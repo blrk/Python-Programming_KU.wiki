@@ -8,7 +8,7 @@
 ### Life  cycle of a thread
 * The following figure illustrates the life time of a thread
 
-<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/Thread-life-cyc.png" width="300" height="500">
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/Thread-life-cyc.png" width="500" height="300">
 
 * CPU execute the process based on time slice manner. 
 * the ready to run threads are available in the **ready queue**
