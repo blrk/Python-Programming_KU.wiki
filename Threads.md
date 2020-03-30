@@ -52,7 +52,8 @@ p1 = MyFirstThread()
 p1.start()
 ```
 * Output 
-` 
+
+``
 runfile('/home/blrk/python-class/thread-demo/first-thread.py', wdir='/home/blrk/python-class/thread-demo')
 Hey my name is: MyFirstThread
-`
+``
