@@ -36,3 +36,4 @@ b2.grid(row=2,column=1, padx=5, pady=5, sticky=E)
 win.mainloop()
 ```
 * output
+<img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/g1.png" width="300" height="300">
