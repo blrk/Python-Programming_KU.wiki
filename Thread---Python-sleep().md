@@ -8,7 +8,7 @@ print("My first line printed")
 sleep(5)
 print("My second line printed after 5 seconds delay")
 ```
-output
+* output
 <pre>
 runfile('/home/blrk/sleep1.py', wdir='/home/blrk')
 My first line printed
