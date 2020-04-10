@@ -18,7 +18,7 @@ class Producer(Thread):
     def __init__(self):
         Thread.__init__(self, name="Producer")              
         
-    def run(self): 
+    def run(self):  # producer produce 
         global chocolates, tray           
         for i in range(0,3):
             tray.append(chocolates[i])
@@ -27,7 +27,7 @@ class Consumer(Thread):
     def __init__(self):
         Thread.__init__(self)
 
-    def run(self):
+    def run(self): # consumer consumes 
         global chocolates, tray
         for j in range(0,3):
             print(tray[0])       
@@ -35,10 +35,27 @@ class Consumer(Thread):
 if __name__ == "__main__":  
     print("** main starts**")
     p = Producer()
-    c = Consumer()
-    #p.start()
+    c = Consumer()  
     p.start()
     c.start()
-    print("** main ends**")  
+    print("** main ends**") 
 ```
+* Output
+<pre>
+* iteration1
+runfile('/home/blrk/python/thread/multi-thread.py', wdir='/home/blrk/python/thread')
+** main starts**
+white
+white
+white
+** main ends**
+* iteration 2 
+runfile('/home/blrk/python/thread/multi-thread.py', wdir='/home/blrk/python/thread')
+** main starts**
+white** main ends**
+
+white
+white
+</pre>
+
  
