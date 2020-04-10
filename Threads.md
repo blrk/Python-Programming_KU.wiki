@@ -1,5 +1,5 @@
 ### Threads
-* Thread is a piece of code in execution :arrow_right: (process) 
+* Thread is a piece of code in execution :arrow_right: (belong to a process or created by a process) 
 * For example a web browser may use different processes to handle different operations such as load an image and load format and print the text
 * Thread is an object in python. 
 * It can keep data, run like methods, store the data.
