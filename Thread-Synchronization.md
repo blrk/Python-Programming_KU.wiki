@@ -1,4 +1,4 @@
-### What is Producer, Consumer problem?
+### What is Producer, Consumer problem? 
 * Assume a assembly line in a factory
 * Person 1 produce an item 
 * Person 2 inspect the item and pass it for packing 
@@ -7,4 +7,38 @@
 * A producer must produce each item before a consumer consumes it.
 * Each item must be consumed before the producer produces the next item.
 * A consumer must consume each item just once.
+### Example 
+```python
+from threading import Thread
+
+chocolates = ['white', 'milk', 'dark'] 
+tray = []
+
+class Producer(Thread):    
+    def __init__(self):
+        Thread.__init__(self, name="Producer")              
+        
+    def run(self): 
+        global chocolates, tray           
+        for i in range(0,3):
+            tray.append(chocolates[i])
+            
+class Consumer(Thread):
+    def __init__(self):
+        Thread.__init__(self)
+
+    def run(self):
+        global chocolates, tray
+        for j in range(0,3):
+            print(tray[0])       
+          
+if __name__ == "__main__":  
+    print("** main starts**")
+    p = Producer()
+    c = Consumer()
+    #p.start()
+    p.start()
+    c.start()
+    print("** main ends**")  
+```
  
