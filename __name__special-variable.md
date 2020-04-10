@@ -17,6 +17,13 @@ if __name__ == "__main__":
 else:
     print("demo1 is imported") # executes when imported 
 ```
+* output - running demo1
+<pre>
+runfile('/home/blrk/python/thread/demo1.py', wdir='/home/blrk/python/thread')
+Demo1 first line
+Demo1: __main__
+demo1 main is running
+</pre>
 * example - demo2
 ```python
 import demo1
@@ -26,14 +33,6 @@ print("Demo2:", __name__)
 if __name__ == "__main__":
     print("demo2 main is running")   
 ```
-* output - running demo1
-<pre>
-runfile('/home/blrk/python/thread/demo1.py', wdir='/home/blrk/python/thread')
-Demo1 first line
-Demo1: __main__
-demo1 main is running
-</pre>
-
 * output - running demo2 
 <pre>
 runfile('/home/blrk/python/thread/demo2.py', wdir='/home/blrk/python/thread')
