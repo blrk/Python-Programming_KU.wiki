@@ -63,7 +63,66 @@ IndexError: list index out of range
 * **release()** :arrow_right: used to release the lock 
 * **wait([timeout])** :arrow_right: used to block the thread and make it wait until some other thread notifies it. called when the calling thread has acquired the lock
 * **notify()** :arrow_right: wakes up any thread waiting on the corresponding condition. only be called when the calling thread has acquired the lock. 
+### synchronized program - Producer Consumer
+```python
+from threading import Thread, Condition
 
+
+chocolates = ['white', 'milk', 'dark']
+tray = []
+
+#condition object
+con = Condition()
+
+class Producer(Thread):
+    def __init__(self):
+        Thread.__init__(self, name="Producer")
+
+    def run(self):  # producer produce 
+        global chocolates, tray
+        for i in range(0,3):
+            con.acquire() #acquire the lock
+            tray.append(chocolates[i]) #placing an item 
+            print(tray[0]+" chocolate produced") #print it 
+            con.notify()  #notify
+            con.wait()  # wait for the consumer to consume
+            con.release() # release the lock
+
+class Consumer(Thread):
+    def __init__(self):
+        Thread.__init__(self)
+
+    def run(self): # consumer consumes 
+        global chocolates, tray
+        for j in range(0,3):
+            con.acquire() # get the lock
+            if len(tray) == 0: #check items exists in the tray
+                print("waitting for the producer")
+                con.wait()
+            print(tray[0] + " chocolate consumed") # consume an item 
+            tray.clear()   # clear the tray            
+            con.notify() #notify 
+            if j < 2:
+                con.wait()  #wait for the producer to produce
+            con.release()  # release the lock   
+
+if __name__ == "__main__":
+    p = Producer()
+    c = Consumer()
+    c.start()
+    p.start()
+```
+* output
+<pre>
+(base) blrk@rk-lpc:~/python/thread> python multi-thread.py 
+waitting for the producer
+white chocolate produced
+white chocolate consumed
+milk chocolate produced
+milk chocolate consumed
+dark chocolate produced
+dark chocolate consumed
+</pre>
 
 
 
