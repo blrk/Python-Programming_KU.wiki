@@ -29,7 +29,4 @@
   * When a thread’s run method has executed its last instruction, the thread dies
 * **context switch**
   * When a thread gives up the CPU, the computer saves its state, so that when the thread returns to the CPU, its run method can pick up where it left off.
-### Implement thread in a python program
-* Common way to create a thread is to define a class that extends the class threading.Thread 
-* new class should include a run method that executes the algorithm in the new thread. 
-* The start method places a thread at the rear of the ready queue.
+
