@@ -40,16 +40,17 @@ if __name__ == "__main__":
     c.start()
     print("** main ends**") 
 ```
-* Output
+* Output - iteration  1 
 <pre>
-* iteration1
 runfile('/home/blrk/python/thread/multi-thread.py', wdir='/home/blrk/python/thread')
 ** main starts**
 white
 white
 white
 ** main ends**
-* iteration 2 
+</pre>
+* Output - iteration  2 
+<pre>
 runfile('/home/blrk/python/thread/multi-thread.py', wdir='/home/blrk/python/thread')
 ** main starts**
 white** main ends**
@@ -57,5 +58,6 @@ white** main ends**
 white
 white
 </pre>
+
 
  
