@@ -56,6 +56,15 @@ Traceback (most recent call last):
 IndexError: list index out of range
 </pre>
 
+### Condition Object - Thread Synchronization 
+* 
+### Condition class methods
+* **acquire(*args)** :arrow_right: used to acquire the lock. 
+* **release()** :arrow_right: used to release the lock 
+* **wait([timeout])** :arrow_right: used to block the thread and make it wait until some other thread notifies it. called when the calling thread has acquired the lock
+* **notify()** :arrow_right: wakes up any thread waiting on the corresponding condition. only be called when the calling thread has acquired the lock. 
+
+
 
 
  
