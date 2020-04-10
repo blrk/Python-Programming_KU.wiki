@@ -30,7 +30,8 @@ class Consumer(Thread):
     def run(self): # consumer consumes 
         global chocolates, tray
         for j in range(0,3):
-            print(tray[0])       
+            print(tray[0])
+            tray.clear()
           
 if __name__ == "__main__":  
     print("** main starts**")
@@ -38,26 +39,23 @@ if __name__ == "__main__":
     c = Consumer()  
     p.start()
     c.start()
-    print("** main ends**") 
+    print("** main ends**")
 ```
-* Output - iteration  1 
+* Output 
 <pre>
 runfile('/home/blrk/python/thread/multi-thread.py', wdir='/home/blrk/python/thread')
 ** main starts**
-white
-white
 white
 ** main ends**
+Exception in thread Thread-210:
+Traceback (most recent call last):
+  File "/home/blrk/anaconda3/lib/python3.7/threading.py", line 917, in _bootstrap_inner
+    self.run()
+  File "/home/blrk/python/thread/multi-thread.py", line 23, in run
+    print(tray[0])
+IndexError: list index out of range
 </pre>
-* Output - iteration  2 
-<pre>
-runfile('/home/blrk/python/thread/multi-thread.py', wdir='/home/blrk/python/thread')
-** main starts**
-white** main ends**
 
-white
-white
-</pre>
 
 
  
