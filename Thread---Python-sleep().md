@@ -20,7 +20,6 @@ My second line printed after 5 seconds delay
 ### sleep() in multi thread scenario
 ```python
 from threading import Thread
-import threading
 import time
 
 class Class1(Thread):
@@ -29,48 +28,8 @@ class Class1(Thread):
         
     def run(self):
         for i in range(1,5):
-            print(threading.current_thread().getName()+str(" i=")+str(i)+str("\n"))
- 
-t1 = Class1() 
-t1.setName("T1")
-t2 = Class1()
-t2.setName("T2")
-t1.start()
-
-t2.start()
-```
-* output
-<pre>
-runfile('/home/blrk/python/thread/multi-thread2.py', wdir='/home/blrk/python/thread')
-T1 i=1
-T2 i=1
-
-T2 i=2
-
-T2 i=3
-
-T2 i=4
-
-
-T1 i=2
-
-T1 i=3
-
-T1 i=4
-</pre>
-### Good Practice 
-```python
-from threading import Thread
-import threading
-import time
-
-class Class1(Thread):
-    def __init__(self):
-        Thread.__init__(self)
-        
-    def run(self):
-        for i in range(1,5):
-            print(threading.current_thread().getName()+str(" i=")+str(i)+str("\n"))
+            print(self.getName()+str(" i=")+str(i)+str("\n"))
+            time.sleep(2)
  
 if __name__ == '__main__':
     print("starting of main thread")
@@ -81,23 +40,23 @@ if __name__ == '__main__':
     t1.start()
     t2.start()
 ```
-* Output
+* output
 <pre>
 runfile('/home/blrk/python/thread/multi-thread2.py', wdir='/home/blrk/python/thread')
 starting of main thread
 T1 i=1
+
 T2 i=1
-
-T2 i=2
-
-
-T2 i=3
-
-T2 i=4
 
 T1 i=2
 
+T2 i=2
+
+T2 i=3
+
 T1 i=3
+
+T2 i=4
 
 T1 i=4
 </pre>
