@@ -3,7 +3,7 @@
 
 <img src="https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/op/Thread-life-cyc.png" width="500" height="300">
 
-* CPU execute the process based on time slice manner. 
+* CPU execute the thread based on time slice manner. 
 * the ready to run threads are available in the **ready queue**
 * After the thread is created, a thread remains inactive until someone runs its start method. 
 * Running this method also makes the thread “ready” and places a reference to it in the ready queue. 
