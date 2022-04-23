@@ -7,7 +7,7 @@
 * At any given	moment in time, the turtle is located at a specific position in the window.
 * This position is specified with (x, y) coordinates. 
 * The coordinate system for Turtle graphics is the standard Cartesian system, with the origin (0, 0) at the center of a window.
-### attributes of a turtle
+### attributes of a turtle :turtle:
 * Heading : Specified in degrees, the heading or direction increases in value as the turtle turns to the left, or counterclockwise.
 * Color : Initially black, the color can be changed.
 * Width : This is the width of the line drawn when the turtle moves. The initial width is 1 pixel.
@@ -16,7 +16,7 @@
 * turtle is an object or instance of Turtle class. 
 * Because a turtle is an object, its operations are also defined as methods.
 * The Turtle class is defined in the turtle module turtle module needs to be imported in order use turtle graphics
-### Creating turtle object
+### Creating turtle object :turtle:
 * example
 ```python
 import turtle
