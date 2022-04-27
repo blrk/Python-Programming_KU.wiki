@@ -2,6 +2,11 @@
 * An image is a picture that has been created or copied and stored in electronic form. 
 * In the context of signal processing, an image is a distributed amplitude of color(s)
 * Images may be two-dimensional, such as a photograph or screen display, or three-dimensional, such as a statue or hologram. 
+### Types of an image
+* BINARY IMAGE– The binary image as its name suggests, contain only two pixel elements i.e 0 & 1,where 0 refers to black and 1 refers to white. This image is also known as Monochrome.
+* BLACK AND WHITE IMAGE– The image which consist of only black and white color is called BLACK AND WHITE IMAGE.
+* 8 bit COLOR FORMAT– It is the most famous image format.It has 256 different shades of colors in it and commonly known as Grayscale Image. In this format, 0 stands for Black, and 255 stands for white, and 127 stands for gray.
+* 16 bit COLOR FORMAT– It is a color image format. It has 65,536 different colors in it.It is also known as High Color Format. In this format the distribution of color is not as same as Grayscale image.
 ### Image Formats
 * JPEG (Joint Photographic Experts Group) 
 * GIF (Graphics Interchange Format)
