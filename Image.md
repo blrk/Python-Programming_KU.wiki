@@ -2,6 +2,11 @@
 * An image is a picture that has been created or copied and stored in electronic form. 
 * In the context of signal processing, an image is a distributed amplitude of color(s)
 * Images may be two-dimensional, such as a photograph or screen display, or three-dimensional, such as a statue or hologram. 
+
+* An image is defined as a two-dimensional function,F(x,y), where x and y are spatial coordinates, and the amplitude of F at any pair of coordinates (x,y) is called the intensity of that image at that point. When x,y, and amplitude values of F are finite, we call it a digital image. 
+* In other words, an image can be defined by a two-dimensional array specifically arranged in rows and columns. 
+* Digital Image is composed of a finite number of elements, each of which elements have a particular value at a particular location.These elements are referred to as picture elements,image elements,and pixels.A Pixel is most widely used to denote the elements of a Digital Image.
+
 ### Types of an image
 * BINARY IMAGE– The binary image as its name suggests, contain only two pixel elements i.e 0 & 1,where 0 refers to black and 1 refers to white. This image is also known as Monochrome.
 * BLACK AND WHITE IMAGE– The image which consist of only black and white color is called BLACK AND WHITE IMAGE.
