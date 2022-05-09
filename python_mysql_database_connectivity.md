@@ -20,12 +20,13 @@ conda install -c anaconda mysql-connector-python
 ### Create a database
 * Click on the database menu
 * create database form appears
-* enter the name of the database as "students" and click on the create button
+* enter the name of the database as "students" and click on the **create** button
 
 ### create a table
 * Enter the name as "stu_details"
 * Number of columns: 3
-* Click the Go button
+* Click the **Go** button
 * The table structure form appears
 * Enter the values as per the following screenshot
 ![https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/screen_sh/table.png](https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/screen_sh/table.png)
+* Once all the details are entered, click the **Save** button
