@@ -15,3 +15,5 @@ conda install -c anaconda mysql-connector-python
 ```
 ### Create a database
 * Click on the database menu
+* create database form appears
+* enter the name of the database and click on the create button
