@@ -13,3 +13,5 @@
 ```bash
 conda install -c anaconda mysql-connector-python
 ```
+### Create a database
+* Click on the database menu
