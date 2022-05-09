@@ -6,6 +6,8 @@
 * start Xampp servers
 * In a browser tab enter this address : [http://localhost/](http://localhost/)
 * click on the phpMyAdmin menu
+* Mac M1 users try this
+ * [https://dev.mysql.com/doc/workbench/en/wb-installing-mac.html](https://dev.mysql.com/doc/workbench/en/wb-installing-mac.html)
 
 ### Install mysql data base connecter 
 * run the following command in the cmd line
