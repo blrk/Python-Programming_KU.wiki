@@ -6,3 +6,10 @@
 * start Xampp servers
 * In a browser tab enter this address : [http://localhost/](http://localhost/)
 * click on the phpMyAdmin menu
+
+### Install mysql data base connecter 
+* run the following command in the cmd line
+
+```bash
+conda install -c anaconda mysql-connector-python
+```
