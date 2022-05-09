@@ -30,3 +30,7 @@ conda install -c anaconda mysql-connector-python
 * Enter the values as per the following screenshot
 ![https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/screen_sh/table.png](https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/screen_sh/table.png)
 * Once all the details are entered, click the **Save** button
+
+### Insert data into the database
+* Select the insert option 
+![https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/screen_sh/insert.png](https://github.com/blrk/18CS2068-Python-Programming-Batch4/blob/master/screen_sh/insert.png)
