@@ -8,7 +8,7 @@
 * click on the phpMyAdmin menu
 * **Mac M1 users try this**
   * [https://dev.mysql.com/doc/workbench/en/wb-installing-mac.html](https://dev.mysql.com/doc/workbench/en/wb-installing-mac.html)
-* **Those who have issues in installing Xampp in windows try this **
+* **Those who have issues in installing Xampp in windows try this**
   * [https://www.simplilearn.com/tutorials/mysql-tutorial/mysql-workbench-installation](https://www.simplilearn.com/tutorials/mysql-tutorial/mysql-workbench-installation)
 
 ### Install mysql data base connecter 
