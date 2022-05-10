@@ -54,3 +54,18 @@ pip install mysql-connector-python
 * In this tutorial, we will learn how to connect SQL with Python using the ‘MySQL Connector Python module. 
 * The Figure given below illustrates how a connection request is sent to MySQL connector Python, how it gets accepted from the database and how the cursor is executed with result data.
 ![https://github.com/blrk/18CS2068-20CS1002-Python-Programming-Batch4/blob/master/screen_sh/SQLConnectionpython-660x432.jpg](https://github.com/blrk/18CS2068-20CS1002-Python-Programming-Batch4/blob/master/screen_sh/SQLConnectionpython-660x432.jpg)
+
+``` python
+# Python program to connect
+# to mysql database
+import mysql.connector
+ 
+# Connecting from the server
+conn = mysql.connector.connect(user = 'username',
+                               host = 'localhost',
+                              database = 'database_name')
+print(conn)
+
+# Disconnecting from the server
+conn.close()
+```
