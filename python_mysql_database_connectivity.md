@@ -55,6 +55,9 @@ pip install mysql-connector-python
 * The Figure given below illustrates how a connection request is sent to MySQL connector Python, how it gets accepted from the database and how the cursor is executed with result data.
 ![https://github.com/blrk/18CS2068-20CS1002-Python-Programming-Batch4/blob/master/screen_sh/SQLConnectionpython-660x432.jpg](https://github.com/blrk/18CS2068-20CS1002-Python-Programming-Batch4/blob/master/screen_sh/SQLConnectionpython-660x432.jpg)
 
+### Connecting to the Database
+* In this example we will be connecting to the MySQL database using connect()
+
 ``` python
 # Python program to connect
 # to mysql database
@@ -66,6 +69,23 @@ conn = mysql.connector.connect(user = 'username',
                               database = 'database_name')
 print(conn)
 
+# Disconnecting from the server
+conn.close()
+```
+* Also for the same, we can use connection.MySQLConnection() class instead of connect():
+
+``` python 
+# Python program to connect
+# to mysql database
+
+from mysql.connector import connection
+ 
+# Connecting to the server
+conn = connection.MySQLConnection(user = 'username',
+                              host = 'localhost',
+                              database = 'database_name')
+print(conn)
+ 
 # Disconnecting from the server
 conn.close()
 ```
