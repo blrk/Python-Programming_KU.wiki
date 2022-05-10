@@ -99,6 +99,31 @@ conn.close()
 ```
 
 ### Run Select Query 
+#### cursor():
+* A cursor is an object which helps to execute the query and fetch the records from the database. 
+* The cursor plays a very important role in executing the query. 
+* Create a cursor
+
+```python 
+mycursor = conn.cursor()
+```
+#### cursor.execute ():
+* The execute () method helps us to execute the query and return records according to the query. 
+* The syntax of the execute () function is:
+
+```python
+execute (query, args = None)
+```
+* Parameters :
+  * query: This should be a string type.
+  * Arguments: By default, the arguments are None because sometimes we can pass only a query like a SELECT query which fetches the records and does not require any values. 
+  * So that’s the reason for the args=None by default. 
+  * But if we want to pass the values in the case of the INSERT query, then the type of the arguments must be a tuple, list, or dict only.
+* Returns:
+  * It will return the count of the numbers of rows affected during the query.
+* Return Type:
+  * The return type will be an integer (int).
+* Example code
 
 ``` python
 import mysql.connector
