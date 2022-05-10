@@ -106,12 +106,16 @@ conn = mysql.connector.connect(user = 'root',
                               database = 'student')
 print(conn)
 
+# preparing a cursor object
 mycursor = conn.cursor()
 
+# run a query 
 mycursor.execute("SELECT * FROM stu_details")
 
+# fetch the data from the table 
 myresult = mycursor.fetchall()
 
+# iterate through the records and print 
 for x in myresult:
   print(x)
 
