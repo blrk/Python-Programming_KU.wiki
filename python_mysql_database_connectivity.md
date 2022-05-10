@@ -125,3 +125,9 @@ for x in myresult:
 # Disconnecting from the server
 conn.close()
 ```
+* Output
+
+```python
+(101, 'Kabilan', 95)
+(102, 'Sowrav', 90)
+```
