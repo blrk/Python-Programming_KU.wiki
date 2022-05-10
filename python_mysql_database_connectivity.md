@@ -131,3 +131,65 @@ conn.close()
 (101, 'Kabilan', 95)
 (102, 'Sowrav', 90)
 ```
+
+### Insert data into the table
+
+```python
+import mysql.connector
+
+# Connecting from the server
+conn = mysql.connector.connect(user = 'root',
+                               host = 'localhost',
+                              database = 'student')
+
+# preparing a cursor object
+mycursor = conn.cursor()
+
+# get the values from the user
+roll_no = int(input("Enter the register No:"))
+name = input("Enter the name:")
+mark = int(input("Enter the marks:"))
+
+# prepare the query
+myquery = "INSERT INTO stu_details (rollno, name, marks) VALUES (%s, %s, %s)"
+val = (roll_no, name, mark)
+
+# run the query
+mycursor.execute(myquery, val)
+
+# make the db chnages permenent
+conn.commit()
+
+# print the number of records inserted
+print(mycursor.rowcount, "records inserted")
+
+# fetch the details from the database and verify
+
+# run a query 
+mycursor.execute("SELECT * FROM stu_details")
+
+
+# fetch the data from the table 
+myresult = mycursor.fetchall()
+
+#print(type(myresult))
+
+# iterate through the records and print 
+for x in myresult:
+  print(x)
+
+conn.close()
+```
+* Output
+
+```python
+Enter the register No:103
+
+Enter the name:Kevin
+
+Enter the marks:99
+1 records inserted
+(101, 'Kabilan', 95)
+(102, 'Sowrav', 90)
+(103, 'Kevin', 99)
+```
