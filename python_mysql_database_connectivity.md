@@ -22,6 +22,8 @@ conda install -c anaconda mysql-connector-python
 ``` bash
 pip install mysql-connector-python 
 ```
+* **Note:** Those who face installation error in mysql-connector-python, run this command in the console of spyder editor as given below
+![https://github.com/blrk/18CS2068-20CS1002-Python-Programming-Batch4/blob/master/screen_sh/install_pip-mysql.jpeg](https://github.com/blrk/18CS2068-20CS1002-Python-Programming-Batch4/blob/master/screen_sh/install_pip-mysql.jpeg)
 
 ### Create a database
 * Click on the database menu
