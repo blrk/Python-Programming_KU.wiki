@@ -123,6 +123,11 @@ execute (query, args = None)
   * It will return the count of the numbers of rows affected during the query.
 * Return Type:
   * The return type will be an integer (int).
+#### Fetch data -- using fetch methods
+* fetchall() :arrow_right: Returns the all or remaining rows from the result set.
+* fetchone() :arrow_right: This will return the single row from the result, and if there is no record to return, then it will return as None.
+* fetchmany([size]) :arrow_right: This will return the number of rows as size specified from the result sets, and if there is no record to return, then it will return []. The default size is 1.
+
 * Example code
 
 ``` python
