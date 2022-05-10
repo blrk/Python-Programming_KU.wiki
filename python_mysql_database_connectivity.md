@@ -94,3 +94,27 @@ print(conn)
 # Disconnecting from the server
 conn.close()
 ```
+
+### Run Select Query 
+
+``` python
+import mysql.connector
+ 
+# Connecting from the server
+conn = mysql.connector.connect(user = 'root',
+                               host = 'localhost',
+                              database = 'student')
+print(conn)
+
+mycursor = conn.cursor()
+
+mycursor.execute("SELECT * FROM stu_details")
+
+myresult = mycursor.fetchall()
+
+for x in myresult:
+  print(x)
+
+# Disconnecting from the server
+conn.close()
+```
