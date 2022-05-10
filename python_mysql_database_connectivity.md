@@ -17,6 +17,12 @@
 ```bash
 conda install -c anaconda mysql-connector-python
 ```
+* **Note: Those who are using stand-alone Python instead of anaconda use this**
+
+``` bash
+pip install mysql-connector-python 
+```
+
 ### Create a database
 * Click on the database menu
 * create database form appears
