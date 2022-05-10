@@ -55,6 +55,11 @@ pip install mysql-connector-python
 * The Figure given below illustrates how a connection request is sent to MySQL connector Python, how it gets accepted from the database and how the cursor is executed with result data.
 ![https://github.com/blrk/18CS2068-20CS1002-Python-Programming-Batch4/blob/master/screen_sh/SQLConnectionpython-660x432.jpg](https://github.com/blrk/18CS2068-20CS1002-Python-Programming-Batch4/blob/master/screen_sh/SQLConnectionpython-660x432.jpg)
 
+### Reset or change MySQL password
+* In Xampp environment MySQL uses a blank password for root
+* You can refer to the following tutorial to learn, how to change the root password (if needed)
+  * [https://kinsta.com/knowledgebase/xampp-mysql-password/](https://kinsta.com/knowledgebase/xampp-mysql-password/)
+
 ### Connecting to the Database
 * In this example we will be connecting to the MySQL database using connect()
 
