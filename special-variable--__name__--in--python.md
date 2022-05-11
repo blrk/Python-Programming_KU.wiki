@@ -64,6 +64,24 @@ if __name__ == "__main__":
   * Create a function called main() to contain the code you want to run.
   * Call other functions from main().
 
+### Write a program to find the sum of the series 
+* $1^2 + 2^2 + .... + N^2$
+```python
+# 1^2 + 2^2 + ... N^2
+def sumOfSeries(n):
+    s = 0
+    for i in range(1, n+1):
+        s += (i * i)
+    return s    
+    
+    
+def main():
+   res = sumOfSeries(5)
+   print("Sum of the series is: ", res)
+   
+if __name__ == "__main__":
+    main()
+```
 
 
 
