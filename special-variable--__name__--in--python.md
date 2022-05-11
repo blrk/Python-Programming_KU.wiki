@@ -65,7 +65,10 @@ if __name__ == "__main__":
   * Call other functions from main().
 
 ### Write a program to find the sum of the series 
-* $$1^2 + 2^2 + .... + N^2$$
+* $$
+1^2 + 2^2 + .... + N^2
+$$
+
 ```python
 # 1^2 + 2^2 + ... N^2
 def sumOfSeries(n):
