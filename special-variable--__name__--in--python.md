@@ -42,3 +42,28 @@ demo1 is imported
 Demo2: __main__
 demo2 main is running
 </pre>
+
+### How to create a main() method for python?
+
+```python
+def main():
+    print("Hello World!")
+
+if __name__ == "__main__":
+    main()
+```
+* In this code, there is a function called main() that prints the phrase Hello World! when the Python interpreter executes it. 
+* There is also a conditional (or if) statement that checks the value of __name__ and compares it to the string "__main__". 
+* When the if statement evaluates to True, the Python interpreter executes main().
+* This code pattern is quite common in Python files that you want to be executed as a script and imported in another module.
+
+### Best Practices for Python Main Functions
+* You will learn about four best practices to make sure that your code can serve a dual purpose:
+  * Put most code into a function or class.
+  * Use __name__ to control execution of your code.
+  * Create a function called main() to contain the code you want to run.
+  * Call other functions from main().
+
+
+
+
